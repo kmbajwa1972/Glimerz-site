@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <title>Browse Home & Kitchen Categories | Glimerz</title>
+    {{ partial "seo-meta.html" . }}
+    <style>
+        body{font-family:Georgia,serif;margin:0;padding:0;color:#2c2c2c;background:#fdfbf7;line-height:1.7}
+        header{text-align:center;padding:60px 20px;background:#fff;border-bottom:1px solid #f4f0ea}
+        header h1{font-size:2.5rem;color:#aa8453;margin:0 0 12px;font-weight:400;letter-spacing:2px}
+        header p{max-width:760px;margin:0 auto;color:#666}
+        .back-link{display:block;text-align:center;margin:28px 0 0;text-decoration:none;color:#aa8453;font-size:.85rem;letter-spacing:1px;text-transform:uppercase}
+        main{max-width:900px;margin:30px auto 80px;padding:0 20px}
+        .intro{background:#fff;border:1px solid #f4f0ea;padding:28px;border-radius:4px;margin-bottom:24px;color:#555}
+        .intro p{margin:0 0 14px}.intro p:last-child{margin-bottom:0}
+        .categories{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+        .category{display:block;padding:28px;background:#fff;border:1px solid #f4f0ea;border-radius:4px;text-decoration:none;color:inherit;box-shadow:0 6px 20px rgba(170,132,83,.04)}
+        .category h2{font-size:1.55rem;font-weight:400;color:#aa8453;margin:0 0 10px}
+        .category p{margin:0 0 16px;color:#666}
+        .category span{color:#aa8453;font-size:.85rem;font-weight:600}
+        .more{text-align:center;margin:32px 0 0;color:#666}
+        .more a{color:#aa8453;font-weight:600}
+        @media(max-width:650px){header{padding:42px 18px}header h1{font-size:2rem}.categories{grid-template-columns:1fr}.intro,.category{padding:22px}}
+    </style>
+</head>
+<body>
+<header>
+    <h1>Explore Glimerz Categories</h1>
+    <p>Choose a topic and find practical inspiration, clear guidance, and thoughtful ideas for improving the spaces you use every day.</p>
+</header>
+<a href="/discover/" class="back-link">← Explore all Glimerz articles</a>
+<main>
+    <section class="intro">
+        <p>Glimerz covers two connected parts of everyday living: the home and the kitchen. Our articles focus on useful decisions, from arranging furniture and choosing lighting to improving kitchen storage, selecting tools, and making rooms feel more welcoming.</p>
+        <p>Start with the category that best matches your project. Each collection brings together practical guides and inspiration you can adapt to your own space, needs, and budget.</p>
+    </section>
+    <div class="categories">
+        <a class="category" href="/home-decor/">
+            <h2>Home &amp; Decor</h2>
+            <p>Explore room styling, furniture layouts, lighting, color, curtains, wall art, storage, renovation, and ideas for making a home feel personal.</p>
+            <span>Browse Home &amp; Decor guides →</span>
+        </a>
+        <a class="category" href="/kitchen/">
+            <h2>Kitchen</h2>
+            <p>Find practical guidance on kitchen organization, storage, workflow, cookware, tools, countertops, ventilation, and everyday cooking spaces.</p>
+            <span>Browse Kitchen guides →</span>
+        </a>
+    </div>
+    <p class="more">For the newest articles and a complete overview, visit <a href="/discover/">Discover Glimerz</a> or return to the <a href="/blog/">Glimerz Journal</a>.</p>
+</main>
+{{ partial "footer.html" . }}
+</body>
+</html>
