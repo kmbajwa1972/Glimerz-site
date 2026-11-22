@@ -29,6 +29,11 @@
         .post-card h2 { margin: 0 0 8px 0; font-size: 1.3rem; font-weight: 400; color: #2c2c2c; }
         .post-card .meta { font-size: 0.85rem; color: #999; font-style: italic; }
         .empty { text-align: center; color: #999; padding: 60px 20px; }
+        .list-intro { margin: 0 0 32px; padding: 24px 28px; background: #fff; border: 1px solid #f4f0ea; border-radius: 4px; color: #555; line-height: 1.75; }
+        .list-intro h2 { margin: 0 0 12px; color: #aa8453; font-size: 1.45rem; font-weight: 400; }
+        .list-intro p { margin: 0 0 12px; }
+        .list-intro p:last-child { margin-bottom: 0; }
+        .list-intro a { color: #aa8453; font-weight: 600; }
     </style>
 </head>
 <body>
@@ -40,6 +45,7 @@
     <a href="/" class="back-link">← Back to Home</a>
 
     <div class="container">
+        {{ with .Content }}<section class="list-intro">{{ . }}</section>{{ end }}
         {{ if .Pages }}
             {{ range .Pages.ByDate.Reverse }}
             <a class="post-card" href="{{ .RelPermalink }}">
