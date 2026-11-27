@@ -1,16 +1,16 @@
 ---
-title: "How to Arrange a Gallery Wall That Looks Thoughtful and Balanced"
+title: How to Arrange a Gallery Wall That Looks Thoughtful and Balanced
 draft: true
 date: 2026-11-27T20:00:00.000+05:00
-description: Plan a gallery wall with confidence. Learn how to choose frames, balance sizes, test layouts, space artwork, and hang everything safely.
-image: /images/home-09.jpg
+description: Plan a gallery wall with confidence. Learn how to choose frames,
+  balance sizes, test layouts, space artwork, and hang everything safely.
+image: /images/gallery-01.jpg
 categories:
   - Home Decor
 guest_post: false
-ai_promo: "room"
+ai_promo: room
 youtube_format: short
 ---
-
 A gallery wall should feel collected and personal, not like a group of pictures that happened to end up together. The difference often comes down to a few decisions made before you put a nail into the wall: choosing a visual theme, balancing frame sizes, planning the arrangement, and keeping the spacing consistent.
 
 Two common approaches can go wrong. A perfectly symmetrical grid of identical frames can feel too formal, while adding frames one at a time without a plan can make the wall look crowded. A little preparation helps you create a display that feels relaxed but intentional.
@@ -27,16 +27,18 @@ For artwork that is not positioned above furniture, placing the centre of the gr
 
 If you are still deciding between one large artwork and a collection, see our [wall art sizing and placement guide](/blog/2026-07-26-wall-art-that-actually-fits-your-space-a-no-guesswork-guide-to-sizing-spacing-and-placement/).
 
+![](/images/gallery-02.jpg)
+
 ## Choose Frames That Belong Together
 
 Gallery wall frames do not have to match. In fact, using different sizes and shapes can make the display feel more personal. What helps the arrangement look cohesive is having at least one consistent element.
 
 You could use:
 
-- A shared frame finish, such as black, white, or warm natural wood.
-- Similar mat colours or border styles.
-- A related subject, such as botanical prints, family photographs, illustrations, or black-and-white photography.
-- A limited colour palette that appears across several pieces.
+* A shared frame finish, such as black, white, or warm natural wood.
+* Similar mat colours or border styles.
+* A related subject, such as botanical prints, family photographs, illustrations, or black-and-white photography.
+* A limited colour palette that appears across several pieces.
 
 A practical way to begin is to choose one or two frame finishes, then vary the sizes and orientations. Mixing every frame colour, art style, and subject at once can make the display feel busy.
 
@@ -60,12 +62,14 @@ If you want something less formal than a grid, try an organic cluster. Begin wit
 
 As you build the grouping:
 
-- Alternate horizontal and vertical frames.
-- Distribute large and small pieces rather than placing all the largest frames together.
-- Keep the outer edges of the complete arrangement reasonably balanced.
-- Step back regularly and look at the grouping from the usual entrance to the room.
+* Alternate horizontal and vertical frames.
+* Distribute large and small pieces rather than placing all the largest frames together.
+* Keep the outer edges of the complete arrangement reasonably balanced.
+* Step back regularly and look at the grouping from the usual entrance to the room.
 
 The arrangement does not need to be perfectly symmetrical. It should simply feel balanced when viewed as one complete composition.
+
+![](/images/gallery-03.jpg)
 
 ### Make a Narrow Wall Work
 
@@ -85,11 +89,13 @@ Choose hanging hardware according to the frame's weight and the type of wall. He
 
 A few small oversights can affect the whole display:
 
-- **Buying all the frames before planning:** Work out the overall layout and sizes first.
-- **Using only small frames:** Include a larger anchor piece to give the grouping structure.
-- **Changing the gaps throughout:** Keep spacing consistent so the arrangement reads as one unit.
-- **Ignoring the furniture below:** Relate the grouping's width and position to the sofa, bed, or console.
-- **Hanging before testing:** Paper templates make it easier to adjust the layout without leaving unnecessary holes.
+* **Buying all the frames before planning:** Work out the overall layout and sizes first.
+* **Using only small frames:** Include a larger anchor piece to give the grouping structure.
+* **Changing the gaps throughout:** Keep spacing consistent so the arrangement reads as one unit.
+* **Ignoring the furniture below:** Relate the grouping's width and position to the sofa, bed, or console.
+* **Hanging before testing:** Paper templates make it easier to adjust the layout without leaving unnecessary holes.
+
+  ![](/images/gallery-04.jpg)
 
 ## The Final Touch
 
