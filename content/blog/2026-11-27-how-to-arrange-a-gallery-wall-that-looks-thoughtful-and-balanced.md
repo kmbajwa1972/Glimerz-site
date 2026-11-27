@@ -1,6 +1,6 @@
 ---
 title: How to Arrange a Gallery Wall That Looks Thoughtful and Balanced
-draft: true
+draft: false
 date: 2026-11-27T20:00:00.000+05:00
 description: Plan a gallery wall with confidence. Learn how to choose frames,
   balance sizes, test layouts, space artwork, and hang everything safely.
@@ -19,7 +19,7 @@ Two common approaches can go wrong. A perfectly symmetrical grid of identical fr
 
 Before choosing frames, look at the wall as a whole and consider what sits beneath it. A gallery wall above a sofa, bed, console, or sideboard should feel connected to that furniture rather than floating independently.
 
-Measure the furniture first. As a useful starting point, aim for a gallery arrangement around 60–75% of the furniture's width. For example, above an 84-inch sofa, a grouping roughly 50–63 inches wide is a sensible range to test. Adjust the size to suit the room and the artwork you have.
+Measure the furniture first. As a useful starting point, aim for a gallery arrangement around 60–75% of the furniture's width. For example, above an 84-inch sofa, a grouping roughly 50–63 inches wide is a sensible range to test. Adjust the size to suit your wall and the artwork you have.
 
 When hanging a gallery wall above a sofa, begin by testing a gap of about 6–10 inches between the sofa back and the lowest frame. The right distance depends on the frame sizes, sofa height, and overall composition. Keep the complete arrangement visually connected to the furniture.
 
@@ -95,7 +95,7 @@ A few small oversights can affect the whole display:
 * **Ignoring the furniture below:** Relate the grouping's width and position to the sofa, bed, or console.
 * **Hanging before testing:** Paper templates make it easier to adjust the layout without leaving unnecessary holes.
 
-  ![](/images/gallery-04.jpg)
+![](/images/gallery-04.jpg)
 
 ## The Final Touch
 
