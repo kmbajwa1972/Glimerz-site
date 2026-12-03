@@ -13,7 +13,7 @@ author: James Carter, USA
 ai_promo: ""
 youtube_format: short
 ---
-# Rebuilding a Kitchen After a Leak: What to Dry, What to Replace, and How to Prevent Future Damage
+## Rebuilding a Kitchen After a Leak: What to Dry, What to Replace, and How to Prevent Future Damage
 
 A kitchen leak can begin with something as small as a dripping sink connection, a damaged dishwasher hose, or a loose refrigerator water line. Unfortunately, water often travels beneath cabinets, behind appliances, and under flooring before the problem becomes visible. By the time a wet patch appears, the damage may extend well beyond the original leak.
 
