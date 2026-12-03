@@ -21,7 +21,7 @@ mid_products:
     affiliate_link: https://amzn.to/4pFil5Z?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/I/81o5FF7kTrL._AC_SL1500_.jpg
 ---
-A patio bar works best when it solves a real outdoor-living problem rather than simply adding another piece of furniture. The goal is to create a small service point where drinks, glasses, ice, napkins, and frequently used items can be reached without sending the host into the house every few minutes. That means the right setup depends on your patio size, weather exposure, seating arrangement, and the way you actually entertain.
+A patio bar works best when it solves a real outdoor-living problem rather than simply adding another piece of furniture. The goal is to create a small service point where drinks, glasses, ice, napkins, and frequently used items can be reached without sending the host into the house every few minutes. That means the right setup depends on your patio size, weather exposure, seating arrangement, and the way you actually entertain. If your patio bar will support outdoor meals as well as drinks, our [table-setting essentials guide](https://glimerz.com/blog/2026-07-23-table-setting-essentials-that-make-any-gathering-feel-special-without-the-cleanup/) covers practical serving details.
 
 ## Start by measuring the patio
 
