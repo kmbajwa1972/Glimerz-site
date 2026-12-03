@@ -11,7 +11,7 @@ guest_post: false
 ---
 A bookshelf has two jobs that can easily compete with each other: it stores things you actually use, and it occupies a large visual area in the room. When every shelf is packed from edge to edge, the unit can look heavy. When every book disappears behind decorative objects, it stops functioning as a bookshelf.
 
-The most useful approach is to treat the bookcase as a collection of small compositions rather than one giant display. Start with the books, work out the largest visual shapes, add a limited number of decorative pieces, and then remove anything that makes the arrangement difficult to use or maintain.
+The most useful approach is to treat the bookcase as a collection of small compositions rather than one giant display. Start with the books, work out the largest visual shapes, add a limited number of decorative pieces, and then remove anything that makes the arrangement difficult to use or maintain. For a balanced wall display nearby, our [wall-art sizing and placement guide](https://glimerz.com/blog/2026-07-26-wall-art-that-actually-fits-your-space-a-no-guesswork-guide-to-sizing-spacing-and-placement/) explains how to choose artwork that suits the available space.
 
 This guide focuses on practical decisions you can make with the bookshelf you already own rather than assuming you need new furniture or a matching collection of accessories. 
 
