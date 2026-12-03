@@ -23,7 +23,7 @@ mid_products:
 ---
 Mixing metal finishes can make a room feel more collected, but only when the finishes have a clear relationship. The goal is not to make every metal identical, and it is not to collect as many finishes as possible. The goal is to decide which finishes should repeat, which should contrast, and where each one belongs.
 
-This matters because most rooms already contain more metal than people realize: cabinet pulls, faucets, appliances, light fixtures, furniture legs, mirror frames, curtain hardware, and picture frames all contribute. Before buying anything new, identify what is already there.
+This matters because most rooms already contain more metal than people realize: cabinet pulls, faucets, appliances, light fixtures, furniture legs, mirror frames, curtain hardware, and picture frames all contribute. Before buying anything new, identify what is already there. If you are still deciding how the room's colors should work together, see our [whole-home color palette guide](https://glimerz.com/blog/2026-07-17-choosing-a-color-palette-that-ties-your-whole-home-together/).
 
 ## Start With a Metal Inventory
 
