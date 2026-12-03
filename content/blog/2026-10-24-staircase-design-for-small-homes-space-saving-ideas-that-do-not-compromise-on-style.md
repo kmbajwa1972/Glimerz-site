@@ -88,7 +88,7 @@ Then calculate the tread depth, riser height, headroom, and clear width. Check t
 
 A reliable stair calculator can help with preliminary geometry and identify dimensions that need closer attention. For example, the free tools at **Stairscalculator.net** may be useful during the planning stage. Calculator results should still be checked against the actual site conditions and local building regulations.
 
-# A Practical Checklist for Staircases in Small Homes
+## A Practical Checklist for Staircases in Small Homes
 
 * Choose a layout that suits the floor plan and the people who will use it.
 * Measure the floor-to-floor rise and the available horizontal run.
@@ -98,16 +98,16 @@ A reliable stair calculator can help with preliminary geometry and identify dime
 * Consider daylight, storage, and visual openness without compromising safety.
 * Confirm the design with a qualified professional or local building authority where required.
 
-# Final Thoughts
+## Final Thoughts
 
 A well-planned staircase can make a small home more functional, comfortable, and visually appealing. A straight flight with built-in storage, an L-shaped stair near a window, or a carefully detailed railing can all contribute to a better use of space. The right choice depends on the home’s layout, the people who live there, and the applicable safety requirements.
 
 Plan the dimensions first, make safety a priority, and then choose the materials and details that suit your interior. With thoughtful design, a staircase can become one of the most useful and attractive features of a compact home.
 
-# References
+## References
 
 *International Residential Code (IRC), 2021 edition, Sections R311.7 (Stairways) and R312 (Guards and Window Fall Protection). Consult the code adopted by the relevant local authority for current requirements.*
 
-# About Stairscalculator.net
+## About Stairscalculator.net
 
 *Stairscalculator.net offers free online tools to help homeowners and builders calculate staircase dimensions, plan stair layouts, and estimate materials. Visit **https://stairscalculator.net** to explore its tools.*
