@@ -25,7 +25,7 @@ A whole-home color palette does not mean painting every room the same color. The
 
 The easiest way to get there is to choose a small group of colors before you start buying decorative pieces. That gives you a framework for paint, upholstery, rugs, curtains, artwork, and smaller accents. It also makes future decorating easier because you can judge a new item against something you already know works.
 
-This guide focuses on a practical method rather than a rigid formula. Your flooring, natural light, existing furniture, and personal taste should influence the final palette.
+This guide focuses on a practical method rather than a rigid formula. Your flooring, natural light, existing furniture, and personal taste should influence the final palette. Once the colors are set, you can carry the same visual logic into finishes and soft furnishings with our guides to [mixing metals](https://glimerz.com/blog/2026-08-09-mixing-metals-in-your-home-the-simple-rules-that-make-it-actually-work/) and [layering textures](https://glimerz.com/blog/2026-07-22-layering-textures-how-throw-pillows-rugs-and-blankets-turn-a-plain-room-into-a-cozy-one/).
 
 ## Start With What You Cannot Easily Change
 
