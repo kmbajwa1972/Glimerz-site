@@ -1,5 +1,5 @@
 ---
-title: Choosing a Color Palette That Ties Your Whole Home Together.
+title: "How to Choose a Whole-Home Color Palette"
 date: 2026-07-17T09:39:00.000-07:00
 description: "How to choose a whole-home color palette: work with fixed finishes, choose an anchor neutral, connect rooms through sightlines, test colors in real light, and build a practical palette you can shop with confidence."
 image: /images/home-05.jpg
