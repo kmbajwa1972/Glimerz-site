@@ -23,7 +23,7 @@ mid_products:
 ---
 A kitchen does not need a huge collection of plates, bowls, and serving pieces. It needs the right pieces for the way you actually eat, cook, host, and store food. That distinction matters because crockery is easy to accumulate and surprisingly difficult to store once every shelf is full.
 
-A useful collection should answer four questions: How many people normally eat at home? How often do you cook from scratch? Do you regularly host guests? And which foods or leftovers need to be stored after cooking? Start there rather than buying a complete set simply because it contains the most pieces.
+A useful collection should answer four questions: How many people normally eat at home? How often do you cook from scratch? Do you regularly host guests? And which foods or leftovers need to be stored after cooking? If you regularly prepare food ahead, our [meal-prep storage guide](https://glimerz.com/blog/2026-08-09-meal-prep-storage-that-actually-works-containers-fridge-organization-and-what-to-buy/) explains how to choose containers and assign refrigerator space. Start there rather than buying a complete set simply because it contains the most pieces.
 
 This guide focuses on the core crockery and food-contact pieces that earn their space. It also treats cabinet space as part of the buying decision, which connects naturally with our [kitchen storage guide](https://glimerz.com/blog/2026-07-10-9-kitchen-storage-ideas-that-actually-make-a-difference/).
 
