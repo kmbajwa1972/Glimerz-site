@@ -26,7 +26,7 @@
     <meta http-equiv="refresh" content="0; url={{ $redirect | absURL }}">
     <script>window.location.replace("{{ $redirect }}");</script>
     {{ else }}
-    <title>{{ if strings.HasSuffix .Title " | Glimerz" }}{{ .Title }}{{ else }}{{ .Title }} | Glimerz{{ end }}</title>
+    <title>{{ if strings.HasSuffix .Title " | Glimerz" }}{{ .Title | truncate 48 }}{{ else }}{{ .Title | truncate 48 }} | Glimerz{{ end }}</title>
     {{ partial "seo-meta.html" . }}
     {{ end }}
     <style>
