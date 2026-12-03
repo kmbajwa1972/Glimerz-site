@@ -8,18 +8,18 @@ categories:
   - Home Decor
 guest_post: false
 products:
-  - affiliate_link: https://a.co/d/073kOWyg?tag= hunterpro0e-20
+  - affiliate_link: https://a.co/d/073kOWyg?tag=hunterpro0e-20
     product_name: Gallery wall frame set (multi-size, matching finish).
     photo: https://m.media-amazon.com/images/I/71yFXafScUL._AC_SL1500_.jpg
   - product_name: Adjustable picture light / wall-mounted art light.
-    affiliate_link: https://amzn.to/4pFOvhH?tag= hunterpro0e-20
+    affiliate_link: https://amzn.to/4pFOvhH?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/I/61EZoGvR9XL._AC_SL1500_.jpg
 mid_products:
   - product_name: Large statement wall mirror.
-    affiliate_link: https://amzn.to/3RtzXVR?tag= hunterpro0e-20
+    affiliate_link: https://amzn.to/3RtzXVR?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/I/81U+l+0YroL._AC_SL1500_.jpg
   - product_name: Removable wall art decals (large format).
-    affiliate_link: https://amzn.to/4c3Ref7?tag= hunterpro0e-20
+    affiliate_link: https://amzn.to/4c3Ref7?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/I/71liIQ7JuTL._AC_SL1500_.jpg
 ---
 Wall art is one of the easiest ways to make a room feel personal, but it is also one of the easiest decorating purchases to get wrong. A beautiful print can still look awkward if it is too small for the furniture below it, hung too high, or surrounded by inconsistent gaps. The good news is that you do not need an interior-design degree to get the proportions right. A tape measure, a few pieces of painter's tape, and a little planning can eliminate most of the guesswork.
