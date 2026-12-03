@@ -22,7 +22,7 @@ Renting does not mean your home has to look temporary. The challenge is choosing
 
 The safest approach is to think in **layers of reversibility**. Start with changes that touch nothing permanently, then consider removable products only after checking your lease and the condition of the existing surfaces. A renter-friendly makeover should be attractive on move-in day and straightforward to undo on move-out day.
 
-This guide focuses on practical decorating rather than assuming that every landlord allows drilling, painting, wallpaper, or hardware changes. Your lease, local tenancy rules, and the condition of the property always take priority.
+This guide focuses on practical decorating rather than assuming that every landlord allows drilling, painting, wallpaper, or hardware changes. For renter-friendly visual updates, you may also find our guides to [choosing a cohesive color palette](https://glimerz.com/blog/2026-07-17-choosing-a-color-palette-that-ties-your-whole-home-together/) and [hanging wall decor without damage](https://glimerz.com/blog/2026-09-09-how-to-hang-things-on-your-walls-without-ruining-them-or-regretting-it-later/) useful. Your lease, local tenancy rules, and the condition of the property always take priority.
 
 ## 1. Read the Lease Before Buying Anything
 
