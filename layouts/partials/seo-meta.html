@@ -1,7 +1,17 @@
 {{- $seoTitle := .Title -}}
 {{- if not (strings.HasSuffix $seoTitle " | Glimerz") -}}{{- $seoTitle = printf "%s | Glimerz" $seoTitle -}}{{- end -}}
 {{- $desc := "Glimerz — curated home & kitchen inspiration, reviews, and product picks." -}}
-{{- if .Params.description -}}{{ $desc = .Params.description }}{{- else if .IsPage -}}{{ if .Summary }}{{ $desc = .Summary | plainify | truncate 160 }}{{ end }}{{- end -}}
+{{- if .Params.description -}}
+  {{- $desc = .Params.description -}}
+{{- else if and .IsHome -}}
+  {{- $desc = "Discover Glimerz for thoughtful home decor inspiration, practical kitchen ideas, product guides, and everyday ways to make your spaces work beautifully." -}}
+{{- else if and .IsSection (eq .Section "blog") -}}
+  {{- $desc = "Explore the latest Glimerz articles for practical home decor inspiration, kitchen organization, buying guides, and ideas for everyday living." -}}
+{{- else if and (eq .Kind "taxonomy") (eq .Data.Plural "categories") -}}
+  {{- $desc = "Browse Glimerz home and kitchen categories for decorating inspiration, practical advice, product guides, and ideas for every room." -}}
+{{- else if .IsPage -}}
+  {{- if .Summary -}}{{- $desc = .Summary | plainify | truncate 160 -}}{{- end -}}
+{{- end -}}
 {{- $img := "images/logo.jpg" | absURL -}}
 {{- if .Params.image -}}{{ $img = .Params.image | absURL }}{{- end -}}
 {{- $keywords := "home decor, kitchen accessories, kitchen ideas, home inspiration, kitchen storage, home decor ideas" -}}
