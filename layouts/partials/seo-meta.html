@@ -1,5 +1,5 @@
-{{- $seoTitle := .Title -}}
-{{- if not (strings.HasSuffix $seoTitle " | Glimerz") -}}{{- $seoTitle = printf "%s | Glimerz" $seoTitle -}}{{- end -}}
+{{- $baseTitle := .Title | truncate 48 -}}
+{{- $seoTitle := printf "%s | Glimerz" $baseTitle -}}
 {{- $desc := "Glimerz — curated home & kitchen inspiration, reviews, and product picks." -}}
 {{- if .Params.description -}}
   {{- $desc = .Params.description -}}
@@ -12,6 +12,7 @@
 {{- else if .IsPage -}}
   {{- if .Summary -}}{{- $desc = .Summary | plainify | truncate 160 -}}{{- end -}}
 {{- end -}}
+{{- $desc = $desc | plainify | htmlUnescape | strings.TrimSpace | truncate 155 -}}
 {{- $img := "images/logo.jpg" | absURL -}}
 {{- if .Params.image -}}{{ $img = .Params.image | absURL }}{{- end -}}
 {{- $keywords := "home decor, kitchen accessories, kitchen ideas, home inspiration, kitchen storage, home decor ideas" -}}
