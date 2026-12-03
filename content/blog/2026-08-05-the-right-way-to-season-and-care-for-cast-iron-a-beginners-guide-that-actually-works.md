@@ -77,7 +77,11 @@ A few dull patches do not automatically mean the pan needs to be stripped and re
 
 Do not leave a bare cast-iron skillet submerged in the sink. Avoid putting ordinary bare cast iron through a dishwasher, where prolonged water exposure and detergent can encourage rust and remove some seasoning. Do not store a pan while it is still damp.
 
-Very acidic foods can be cooked in a well-seasoned pan, but long cooking of acidic ingredients can be harder on a newer or thinner seasoning layer. If you regularly make long tomato-based braises or similar dishes, enameled cast iron may be the more convenient choice. **What About Soap?** This is one of the easiest myths to remove from your routine. Modern dish soap used normally does not mean you have to throw away a well-established seasoning layer.
+Very acidic foods can be cooked in a well-seasoned pan, but long cooking of acidic ingredients can be harder on a newer or thinner seasoning layer. If you regularly make long tomato-based braises or similar dishes, enameled cast iron may be the more convenient choice. 
+
+### What About Soap?
+
+ This is one of the easiest myths to remove from your routine. Modern dish soap used normally does not mean you have to throw away a well-established seasoning layer.
 
 The more important question is what happens after washing. If the pan is rinsed, dried thoroughly, and maintained appropriately, normal cleaning should not require a special ritual. If a pan has delicate or damaged seasoning, extremely aggressive scrubbing can remove more of it than necessary. Match the cleaning method to the actual residue rather than automatically using the harshest tool available.
 
