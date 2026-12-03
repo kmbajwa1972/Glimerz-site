@@ -1,5 +1,5 @@
 ---
-title: "Choosing the Right Curtains: How to Get Length, Fabric, and Style Right the First Time."
+title: "How to Choose Curtains: Length, Fabric, Width and Style"
 date: 2026-08-05T10:07:00.000-07:00
 description: "A practical curtain buying guide covering window measurements, panel width, curtain length, fabric and lining choices, hardware, and room-by-room decisions."
 image: /images/home-11.jpg

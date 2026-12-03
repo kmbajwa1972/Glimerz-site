@@ -1,6 +1,5 @@
 ---
-title: "Coffee and Tea Station Ideas: Turning a Kitchen Corner Into Your
-  Favorite Spot in the House."
+title: "Coffee and Tea Station Ideas for a More Organized Kitchen"
 date: 2026-08-03T07:47:00.000-07:00
 description: "A practical coffee and tea station guide covering location, counter space, equipment, storage, mug display, power and water access, and small-kitchen layouts."
 image: /images/coffee-cup-on-kitchen-counter-with-scattered-beans-and-green.jpg

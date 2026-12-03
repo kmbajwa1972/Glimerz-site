@@ -1,5 +1,5 @@
 ---
-title: "Transform Your Living Space: Modern Home Decor Ideas for a Stylish and Comfortable Home."
+title: "Modern Home Decor Ideas for a Stylish, Comfortable Home"
 date: 2026-08-11T11:16:00.000-07:00
 description: "Create a more cohesive home with thoughtful color, furniture scale, lighting, texture and storage. These ideas help rooms feel connected without replacing everything."
 image: /images/home-13.jpg

@@ -1,5 +1,5 @@
 ---
-title: "Mixing Metals in Your Home: The Simple Rules That Make It Actually Work."
+title: "How to Mix Metal Finishes in Home Decor"
 date: 2026-08-09T08:23:00.000-07:00
 description: "Warm brass, cool chrome and dark iron can work together when finishes have a clear balance. Use these simple rules to combine metal accents across rooms."
 image: /images/home-12.jpg

@@ -1,6 +1,5 @@
 ---
-title: "Meal Prep Storage That Actually Works: Containers, Fridge Organization,
-  and What to Buy."
+title: "Meal Prep Storage: Containers, Fridge Organization and Buying Tips"
 date: 2026-08-09T08:09:00.000-07:00
 description: A practical meal prep storage guide covering container materials, portion sizes, fridge and freezer organization, labeling, reheating, and buying priorities.
 image: /images/kitchen-12.jpg
