@@ -23,7 +23,7 @@ mid_products:
 ---
 A spice drawer can be beautifully arranged and still become frustrating after a few weeks. The problem is usually not a lack of labels or matching containers. It is that the storage system ignores how the cook reaches for spices, how much space the drawer actually has, and how often the containers need to be refilled.
 
-The goal is not a picture-perfect drawer. It is a system that lets you find the right spice quickly, return it to the same place, and maintain the arrangement without turning every grocery trip into an organizing project.
+The goal is not a picture-perfect drawer. It is a system that lets you find the right spice quickly, return it to the same place, and maintain the arrangement without turning every grocery trip into an organizing project. If you are planning a wider kitchen reset, our [kitchen organization guide](https://glimerz.com/blog/2026-08-20-kitchen-organization-ideas-that-instantly-make-cooking-easier/) explains how to organize around everyday cooking habits.
 
 ## Start with a 15-minute spice audit
 
