@@ -23,7 +23,7 @@ mid_products:
 ---
 Curtains are not simply a finishing accessory. They control privacy, daylight, glare, warmth, and the visual relationship between a window and the rest of the room. That is why buying them by color alone often leads to disappointment. A panel can look beautiful online and still be the wrong length, too narrow for the window, too sheer for the room, or difficult to operate once installed.
 
-The easiest way to get curtains right is to treat the purchase as a small measuring and planning project. Decide what the window needs to do, measure before shopping, then choose the fabric and style that support that job.
+The easiest way to get curtains right is to treat the purchase as a small measuring and planning project. Decide what the window needs to do, measure before shopping, then choose the fabric and style that support that job. Curtains also contribute to a room's overall texture and color balance; see our guides to [layering textures](https://glimerz.com/blog/2026-07-22-layering-textures-how-throw-pillows-rugs-and-blankets-turn-a-plain-room-into-a-cozy-one/) and [choosing a whole-home color palette](https://glimerz.com/blog/2026-07-17-choosing-a-color-palette-that-ties-your-whole-home-together/).
 
 ## Start With the Window, Not the Curtain Color
 
