@@ -41,7 +41,7 @@ Then divide the list into three groups:
 
 **Cosmetic later:** accessories and decorative purchases that are nice to have but do not solve an important problem.
 
-This simple ranking prevents one of the most common budget mistakes: spending the available money on decoration before addressing the room's basic function.
+This simple ranking prevents one of the most common budget mistakes: spending the available money on decoration before addressing the room's basic function. This room-by-room approach also works best when the finishes feel connected; use our [whole-home color palette guide](https://glimerz.com/blog/2026-07-17-choosing-a-color-palette-that-ties-your-whole-home-together/) to plan colors before buying accessories.
 
 ## 2. Set a Budget Before Choosing Finishes
 
