@@ -22,7 +22,7 @@ mid_products:
     affiliate_link: https://amzn.to/4yVX4co?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/I/51-fjCxdSsL._AC_SL1000_.jpg
 ---
-Cast iron is durable, versatile, and much less complicated to maintain than its reputation suggests. The key is not a long list of rules; it is understanding what seasoning does, controlling moisture, and matching the pan to the food you cook. This guide focuses on a practical routine for a new or already-seasoned skillet, plus a separate process for a pan that has developed rust or badly damaged seasoning. It also explains when bare cast iron is a good choice and when enameled cast iron makes more sense.
+Cast iron is durable, versatile, and much less complicated to maintain than its reputation suggests. If you are comparing cookware materials for different cooking habits, our [cookware materials guide](https://glimerz.com/blog/2026-10-10-cookware-materials-explained-how-to-match-pots-and-pans-to-the-way-you-actually-cook/) explains the practical differences. The key is not a long list of rules; it is understanding what seasoning does, controlling moisture, and matching the pan to the food you cook. This guide focuses on a practical routine for a new or already-seasoned skillet, plus a separate process for a pan that has developed rust or badly damaged seasoning. It also explains when bare cast iron is a good choice and when enameled cast iron makes more sense.
 
 
 
