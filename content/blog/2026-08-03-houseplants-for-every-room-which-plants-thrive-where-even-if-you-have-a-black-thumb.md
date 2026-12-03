@@ -25,7 +25,7 @@ Houseplants are one of the easiest ways to bring color, shape, and a sense of li
 
 The better approach is to choose the plant **after** you understand the room. Light, temperature, humidity, available space, watering habits, and pets or children all matter. Once those conditions are clear, plant selection becomes much less of a guessing game.
 
-This guide focuses on practical placement rather than promising that one plant will thrive everywhere. Plant varieties differ, growing conditions change with the season, and care requirements can vary by cultivar, so use the recommendations as starting points and check the care information for the exact plant you buy.
+This guide focuses on practical placement rather than promising that one plant will thrive everywhere. Plant varieties differ, growing conditions change with the season, and care requirements can vary by cultivar, so use the recommendations as starting points and check the care information for the exact plant you buy. Plants can also help finish a room's overall look; our [modern home decor guide](https://glimerz.com/blog/2026-08-11-transform-your-living-space-modern-home-decor-ideas-for-a-stylish-and-comfortable-home/) covers how to bring the different elements together.
 
 
 
