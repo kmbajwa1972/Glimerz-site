@@ -25,7 +25,7 @@ A room can have a good paint color, attractive furniture, and carefully chosen a
 
 Texture is the quality you notice when a surface looks or feels smooth, rough, soft, woven, ribbed, nubby, matte, glossy, or slightly irregular. A chunky knit blanket beside a smooth sofa creates a different visual experience from a room where every textile has the same finish. A woven rug can introduce another layer against polished flooring, while linen-look curtains soften a hard window frame.
 
-The useful part is that texture does not require a complete room makeover. You can build it gradually, starting with the largest surfaces and adding smaller contrasts until the room feels balanced.
+The useful part is that texture does not require a complete room makeover. You can build it gradually, starting with the largest surfaces and adding smaller contrasts until the room feels balanced. For two of the largest soft surfaces, see our practical guides to [choosing curtains](https://glimerz.com/blog/2026-08-05-choosing-the-right-curtains-how-to-get-length-fabric-and-style-right-the-first-time/) and [choosing the right area-rug size](https://glimerz.com/blog/2026-09-16-how-to-choose-the-right-area-rug-size-for-every-room/).
 
 ## First Understand What Your Room Already Has
 
