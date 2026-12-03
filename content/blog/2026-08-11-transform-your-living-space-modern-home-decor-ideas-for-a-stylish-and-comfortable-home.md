@@ -23,7 +23,7 @@ mid_products:
 ---
 A whole-home decorating project becomes much easier when you stop treating every room as a separate shopping assignment. Instead of buying attractive pieces one by one and hoping they eventually work together, build a simple system: define the look, identify what is staying, establish a repeatable color palette, solve furniture layout and lighting, then add texture and personality.
 
-This approach is especially useful when a home needs several rooms refreshed at the same time. It gives you a sequence for deciding what deserves money first and what can wait. The goal is not to make every room identical. The goal is to make the rooms feel related while allowing each one to serve its own purpose.
+This approach is especially useful when a home needs several rooms refreshed at the same time. It gives you a sequence for deciding what deserves money first and what can wait. The goal is not to make every room identical. The goal is to make the rooms feel related while allowing each one to serve its own purpose. Two useful foundations are a consistent [whole-home color palette](https://glimerz.com/blog/2026-07-17-choosing-a-color-palette-that-ties-your-whole-home-together/) and a thoughtful mix of [textures](https://glimerz.com/blog/2026-07-22-layering-textures-how-throw-pillows-rugs-and-blankets-turn-a-plain-room-into-a-cozy-one/).
 
 ## 1. Define the Style in Practical Terms
 
