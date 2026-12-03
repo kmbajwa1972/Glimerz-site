@@ -1,7 +1,7 @@
 ---
-title: Paint Finish Mistakes That Can Make a Room Look Worse — and What to Use Instead.
+title: "Matte vs. Eggshell Finish: How to Choose the Right Paint"
 date: 2026-09-01T10:52:00.000-07:00
-description: Avoid common paint finish mistakes with a practical guide to choosing matte, eggshell, satin, or semi-gloss based on surface condition, traffic, cleaning, lighting, and room use.
+description: "Compare matte vs. eggshell finish, plus satin and semi-gloss, by wall condition, cleaning needs, traffic and lighting before choosing paint."
 image: /images/home-20.jpg
 categories:
   - Home Decor
