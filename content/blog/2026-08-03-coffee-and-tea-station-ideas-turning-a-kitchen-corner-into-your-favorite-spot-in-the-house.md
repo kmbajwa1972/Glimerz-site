@@ -24,7 +24,7 @@ mid_products:
 ---
 A coffee and tea station works best when it is designed around a real morning routine rather than around a collection of attractive accessories. The useful question is not “How can I make this corner look like a café?” but “What do I reach for, in what order, and where should each item live?” Once those decisions are clear, styling becomes much easier.
 
-This guide takes you through the planning process, from choosing the location and measuring the available space to deciding what belongs on the counter, what should move upward onto a shelf, and when a rolling cart makes more sense than a permanent setup. 
+This guide takes you through the planning process, from choosing the location and measuring the available space to deciding what belongs on the counter, what should move upward onto a shelf, and when a rolling cart makes more sense than a permanent setup. The same workflow-first thinking is useful throughout the kitchen; our [kitchen organization guide](https://glimerz.com/blog/2026-08-20-kitchen-organization-ideas-that-instantly-make-cooking-easier/) covers the wider layout. 
 
 ## 1. Choose the Location Before Buying Anything
 
