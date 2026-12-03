@@ -26,7 +26,7 @@ ai_promo: room
 ---
 A newly built house can be structurally new and still feel unfinished. Builder-selected finishes are often designed to be practical and broadly appealing, not necessarily tailored to the way your household cooks, works, stores things, relaxes, or entertains.
 
-That makes a new build an unusual renovation project. With an older property, much of the budget may go toward repairing what is worn out. With a new house, the opportunity is different: **correct defects while they are still covered, improve the infrastructure that is difficult to change later, and then personalize the visible finishes.**
+That makes a new build an unusual renovation project. With an older property, much of the budget may go toward repairing what is worn out. With a new house, the opportunity is different: **correct defects while they are still covered, improve the infrastructure that is difficult to change later, and then personalize the visible finishes.** For smaller, decor-led updates after the essential work is complete, see our [budget home renovation plan](https://glimerz.com/blog/2026-07-11-home-decor-renovation-tips/).
 
 The order matters. Repainting a room and then opening the ceiling for new wiring is wasted effort. Installing new flooring before built-in carpentry can mean protecting or repairing a finish that should have been installed later.
 
