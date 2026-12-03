@@ -24,7 +24,7 @@ mid_products:
 ---
 Wall art is one of the easiest ways to make a room feel personal, but it is also one of the easiest decorating purchases to get wrong. A beautiful print can still look awkward if it is too small for the furniture below it, hung too high, or surrounded by inconsistent gaps. The good news is that you do not need an interior-design degree to get the proportions right. A tape measure, a few pieces of painter's tape, and a little planning can eliminate most of the guesswork.
 
-This guide focuses on the practical decisions: how wide the art should be, where its center should sit, how much space to leave between pieces, and when a single work is better than a gallery wall.
+This guide focuses on the practical decisions: how wide the art should be, where its center should sit, how much space to leave between pieces, and when a single work is better than a gallery wall. If you are styling shelves and nearby display areas too, our [bookshelf styling guide](https://glimerz.com/blog/2026-08-03-how-to-style-a-bookshelf-that-looks-curated-not-cluttered/) shows how to balance useful objects with decorative pieces.
 
 ## Start With the Furniture, Not the Empty Wall
 
