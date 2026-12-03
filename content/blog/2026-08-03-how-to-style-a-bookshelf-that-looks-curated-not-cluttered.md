@@ -214,3 +214,5 @@ The best bookshelf usually looks collected rather than manufactured because it r
 - [Wall Art That Actually Fits Your Space: A Guide to Sizing, Spacing, and Placement](/blog/2026-07-26-wall-art-that-actually-fits-your-space-a-no-guesswork-guide-to-sizing-spacing-and-placement/)
 - [Small Space, Big Impact: Decorating Ideas for Apartments and Compact Rooms](/blog/2026-07-29-small-space-big-impact-decorating-ideas-for-apartments-and-compact-rooms/)
 - [Choosing a Color Palette That Ties Your Whole Home Together](/blog/2026-07-17-choosing-a-color-palette-that-ties-your-whole-home-together/)
+
+- [Make a Rental Apartment Feel Like Home Without Losing Your Deposit](/blog/2026-07-16-how-to-make-a-rental-apartment-feel-like-home-without-losing-your-deposit/)
