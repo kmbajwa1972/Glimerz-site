@@ -23,7 +23,7 @@ mid_products:
 ---
 Open kitchen shelving can look wonderfully light and accessible, but the photographs rarely show the trade-off: whatever you put on the shelf becomes part of the room's visual background. That can be an advantage when the contents are useful and cohesive, and a daily annoyance when they are cluttered, greasy, rarely used, or difficult to reach.
 
-The right question is not simply, “Do open shelves look good?” It is, “Will open shelves improve this particular kitchen without taking away storage I genuinely need?” Use the guide below to make that decision before removing cabinet doors or drilling into a wall.
+The right question is not simply, “Do open shelves look good?” It is, “Will open shelves improve this particular kitchen without taking away storage I genuinely need?” Use the guide below to make that decision before removing cabinet doors or drilling into a wall. For a wider look at making cabinets and drawers easier to use, see our [kitchen storage guide](https://glimerz.com/blog/2026-07-10-9-kitchen-storage-ideas-that-actually-make-a-difference/).
 
 ## Start with the storage decision, not the styling
 
