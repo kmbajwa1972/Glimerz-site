@@ -24,6 +24,8 @@ concurrency:
 
 jobs:
   build:
+    # SEO maintenance edits must not launch paid video-generation work.
+    if: ${{ !contains(github.event.head_commit.message, '[seo-maintenance]') }}
     runs-on: ubuntu-latest
     timeout-minutes: 60
     permissions:
