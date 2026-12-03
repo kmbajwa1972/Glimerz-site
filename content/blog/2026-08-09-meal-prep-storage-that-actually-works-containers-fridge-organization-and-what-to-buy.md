@@ -24,7 +24,7 @@ mid_products:
 ---
 Meal prep is only useful when the food remains easy to identify, store, reheat, and eat throughout the week. The cooking may happen on Sunday, but the storage decisions determine what happens on Tuesday when the refrigerator is full and you need one meal quickly.
 
-A good system does not require a matching collection of expensive containers. It needs the right sizes, materials that suit the way you use them, a predictable place for prepared food, and a simple labeling routine. This guide shows how to build that system without filling your cabinets with containers you rarely use.
+A good system does not require a matching collection of expensive containers. It needs the right sizes, materials that suit the way you use them, a predictable place for prepared food, and a simple labeling routine. This guide shows how to build that system without filling your cabinets with containers you rarely use. If your main challenge is finding space for everyday cookware and pantry items, our [kitchen organization guide](https://glimerz.com/blog/2026-08-20-kitchen-organization-ideas-that-instantly-make-cooking-easier/) offers a broader workflow approach.
 
 
 
