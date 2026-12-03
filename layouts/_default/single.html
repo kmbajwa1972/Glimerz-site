@@ -106,6 +106,26 @@
         {{ .Content }}
       {{ end }}
     </div>
+    {{ if eq .Section "blog" }}
+      {{ $hasRelatedHeading := gt (len (findRE "(?m)^#{1,3}\\s+Related" .RawContent)) 0 }}
+      {{ if not $hasRelatedHeading }}
+        {{ $current := . }}
+        {{ $relatedPages := slice }}
+        {{ range where site.RegularPages "Section" "blog" }}
+          {{ if and (ne .RelPermalink $current.RelPermalink) (gt (len (intersect .Params.categories $current.Params.categories)) 0) }}
+            {{ $relatedPages = $relatedPages | append . }}
+          {{ end }}
+        {{ end }}
+        {{ with first 3 $relatedPages }}
+    <nav class="related-articles" aria-label="Related articles" style="margin:2rem 0;padding:1.25rem;border:1px solid #e8e1d8;border-radius:10px;">
+      <h2 style="margin:0 0 .75rem;">Related articles</h2>
+      <ul style="margin:0;padding-left:1.25rem;">
+        {{ range . }}<li style="margin:.4rem 0;"><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}
+      </ul>
+    </nav>
+        {{ end }}
+      {{ end }}
+    {{ end }}
     {{ if .Params.products }}
     <div class="products"><h2>Optional Product References</h2><p style="color:#777;font-size:.9rem;margin-top:-12px;">These products are optional examples related to this article. Product details and availability may change; please verify current information with the retailer.</p><div class="products-grid">
       {{ range .Params.products }}<div class="product-card">{{ if .product_name }}<h3>{{ .product_name }}</h3>{{ end }}{{ if .photo }}<a href="{{ .affiliate_link }}" target="_blank" rel="nofollow sponsored noopener" class="product-photo-link"><img class="product-photo" src="{{ .photo }}" alt="{{ .product_name }}"></a>{{ end }}{{ if .affiliate_link }}<a href="{{ .affiliate_link }}" target="_blank" rel="nofollow sponsored noopener" class="shop-btn">View product →</a><div class="affiliate-disclosure">Affiliate link. We may earn from qualifying purchases.</div>{{ end }}</div>{{ end }}
