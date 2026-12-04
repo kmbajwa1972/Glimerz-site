@@ -1,23 +1,25 @@
 ---
 title: "Where to Place Your Sofa, Bed and Chairs: A Room-by-Room Layout Guide"
 date: 2026-10-13T13:25:21.571Z
-description: "Not sure where your furniture should go? Use these practical living-room, bedroom, and open-plan layout examples to make seating more comfortable and keep everyday routes clear."
-image: /images/home-26.jpg
+description: Not sure where your furniture should go? Use these practical
+  living-room, bedroom, and open-plan layout examples to make seating more
+  comfortable and keep everyday routes clear.
+image: /images/home-26.webp
 categories:
   - Home Decor
 guest_post: false
 products:
-  - product_name: "Laser Measure, RockSeed Digital Laser Distance Meter with 2 Bubble Levels"
+  - product_name: Laser Measure, RockSeed Digital Laser Distance Meter with 2 Bubble Levels
     affiliate_link: https://link.amazon/B09apDMcs?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/I/61g53nDB+SL._AC_SL1477_.jpg
-  - product_name: "Felt Furniture Pads X-PROTECTOR 133 PCS Premium Furniture Pads"
+  - product_name: Felt Furniture Pads X-PROTECTOR 133 PCS Premium Furniture Pads
     affiliate_link: https://link.amazon/B0fgVgC66?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/I/81n7OmTSxXL._AC_SL1500_.jpg
 mid_products:
-  - product_name: "YASONIC 69.3-inch Narrow Console Table for Behind the Sofa"
+  - product_name: YASONIC 69.3-inch Narrow Console Table for Behind the Sofa
     affiliate_link: https://link.amazon/B04s9ZBm0?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/I/71fU61BzljL._AC_SL1500_.jpg
-  - product_name: "Freestanding Room Divider with Shelves"
+  - product_name: Freestanding Room Divider with Shelves
     affiliate_link: https://link.amazon/B04F9BFsS?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/I/71v9lsy11SL._AC_SL1500_.jpg
 ---
