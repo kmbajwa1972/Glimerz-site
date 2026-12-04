@@ -1,8 +1,10 @@
 ---
 title: Cozy Minimalist Home Decor Ideas That Make a Small Space Feel Expensive
 date: 2026-08-20T09:42:00.000-07:00
-description: A practical cozy-minimalist decorating guide for small rooms, with furniture sizing, lighting, rug placement, texture, storage, a worked 400-square-foot example, budget tiers, and common mistakes.
-image: /images/home-16.jpg
+description: A practical cozy-minimalist decorating guide for small rooms, with
+  furniture sizing, lighting, rug placement, texture, storage, a worked
+  400-square-foot example, budget tiers, and common mistakes.
+image: /images/home-16.webp
 categories:
   - Home Decor
 guest_post: false
