@@ -5,6 +5,7 @@ date: 2026-11-27T20:00:00.000+05:00
 description: Plan a gallery wall with confidence. Learn how to choose frames,
   balance sizes, test layouts, space artwork, and hang everything safely.
 image: /images/gallery-01.jpg
+image_alt: Gallery wall of botanical and abstract prints above a teal sofa, with a small hanging plant
 categories:
   - Home Decor
 guest_post: false
@@ -27,7 +28,7 @@ For artwork that is not positioned above furniture, placing the centre of the gr
 
 If you are still deciding between one large artwork and a collection, see our [wall art sizing and placement guide](/blog/2026-07-26-wall-art-that-actually-fits-your-space-a-no-guesswork-guide-to-sizing-spacing-and-placement/).
 
-![](/images/gallery-02.jpg)
+![Living room with a white sectional sofa beneath an arrangement of framed wall art and hanging pendant lights](/images/gallery-02.jpg)
 
 ## Choose Frames That Belong Together
 
@@ -69,7 +70,7 @@ As you build the grouping:
 
 The arrangement does not need to be perfectly symmetrical. It should simply feel balanced when viewed as one complete composition.
 
-![](/images/gallery-03.jpg)
+![Black writing desk styled with framed prints, a desk lamp, books, plants and decorative objects](/images/gallery-03.jpg)
 
 ### Make a Narrow Wall Work
 
@@ -95,7 +96,7 @@ A few small oversights can affect the whole display:
 * **Ignoring the furniture below:** Relate the grouping's width and position to the sofa, bed, or console.
 * **Hanging before testing:** Paper templates make it easier to adjust the layout without leaving unnecessary holes.
 
-![](/images/gallery-04.webp)
+![Bright hallway with a green display shelf, framed artwork, a potted plant and an upholstered bench](/images/gallery-04.webp)
 
 ## The Final Touch
 
