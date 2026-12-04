@@ -5,6 +5,7 @@ description: A practical cozy-minimalist decorating guide for small rooms, with
   furniture sizing, lighting, rug placement, texture, storage, a worked
   400-square-foot example, budget tiers, and common mistakes.
 image: /images/home-16.webp
+image_alt: "Modern white two-storey house with wood-paneled ceilings, glass balcony railings, and a swimming pool in the foreground"
 categories:
   - Home Decor
 guest_post: false
