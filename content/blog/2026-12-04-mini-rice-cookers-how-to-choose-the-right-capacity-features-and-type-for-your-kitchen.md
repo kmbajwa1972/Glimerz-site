@@ -103,5 +103,3 @@ For more practical advice on choosing and using kitchen equipment, explore these
 * [Cookware Materials Explained: How to Match Pots and Pans to the Way You Actually Cook](/blog/2026-10-10-cookware-materials-explained-how-to-match-pots-and-pans-to-the-way-you-actually-cook/) — understand the differences between common cookware materials.
 * [Kitchen Timers, Thermometers and Scales: The Precision Tools That Quietly Improve Every Meal](/blog/2026-10-24-kitchen-timers-thermometers-and-scales-the-precision-tools-that-quietly-improve-every-meal/) — practical tools for more consistent cooking.
 * [How to Choose Mixing Bowls and Utensils](/blog/2026-09-20-how-to-choose-mixing-bowls-utensils-sizes-materials-and-features-for-your-actual-kitchen-habits/) — useful preparation essentials for everyday meals.
-
-<!-- image format optimization: preserve original pixel dimensions -->
