@@ -95,7 +95,7 @@ A few small oversights can affect the whole display:
 * **Ignoring the furniture below:** Relate the grouping's width and position to the sofa, bed, or console.
 * **Hanging before testing:** Paper templates make it easier to adjust the layout without leaving unnecessary holes.
 
-![](/images/gallery-04-resized.webp)
+![](/images/gallery-04-resized-final.webp)
 
 ## The Final Touch
 
