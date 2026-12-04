@@ -6,6 +6,7 @@ description: Explore kitchen backsplash materials, colours, tile patterns and
   installation tips. Learn how to choose a practical, beautiful backsplash for
   your kitchen.
 image: /images/kitchen-27.webp
+image_alt: Modern kitchen with light wood cabinets, a stone island countertop and built-in ovens
 categories:
   - Kitchen Accessories
 guest_post: false
