@@ -7,6 +7,7 @@ description: A practical guide to mini rice cookers, including capacity, cooker
   types, useful features, cleaning, cooking results and what to check before
   buying.
 image: /images/rice-001.webp
+image_alt: "Basmati rice topped with browned meat and sliced sausage, served in a black cooking pot."
 categories:
   - Kitchen Accessories
 guest_post: false
@@ -28,7 +29,7 @@ For a person who usually cooks a small serving at a time, a compact model may be
 
 Rice expands as it absorbs water, so never fill the inner pot beyond the manufacturer's recommended limit. The measuring cup supplied with a cooker may also differ from a standard kitchen measuring cup. Use the cup and water markings provided for that particular model, and follow its instructions when trying a new type of rice.
 
-![](/images/rice-02.webp)
+![Bowl of cooked white rice with fresh herbs and lemongrass, surrounded by spices and sauces](/images/rice-02.webp)
 
 ## Understand the Main Types of Mini Rice Cookers
 
@@ -48,7 +49,7 @@ A removable inner lid or steam vent can make a difference during cleaning. Rice 
 
 Other useful details include a secure lid, a stable base, clear water markings, a comfortable handle, and a power cord that suits your counter arrangement. A simple control panel and readable markings can be more valuable than a long list of automatic programs.
 
-![](/images/rice-03.webp)
+![Two pots of noodle soup with steamed dumplings arranged on a wooden table](/images/rice-03.webp)
 
 ## Consider the Rice You Usually Cook
 
@@ -74,7 +75,7 @@ Wipe the exterior with a soft, slightly damp cloth. Keep water away from the ele
 
 The heating plate and the underside of the inner pot should be kept clean and dry. Rice grains or moisture trapped between these surfaces can affect contact and may interfere with cooking. Check the power cord and plug from time to time, and stop using the appliance if you notice damage, unusual smells, or signs of overheating.
 
-![](/images/rice-04.webp)
+![White Toshiba digital mini rice cooker with removable inner pot, measuring cup and serving utensils](/images/rice-04.webp)
 
 ## Common Mistakes to Avoid
 
@@ -96,7 +97,7 @@ The best mini rice cooker is not necessarily the one with the most settings or t
 
 A compact appliance should make everyday cooking easier. If a simple model meets your needs, there is little reason to pay extra for programs you will rarely use.
 
-![](/images/rice-002.webp)
+![White Dash compact rice cooker with glass lid and simple cook and warm controls](/images/rice-002.webp)
 
 ## Related Kitchen Guides
 
