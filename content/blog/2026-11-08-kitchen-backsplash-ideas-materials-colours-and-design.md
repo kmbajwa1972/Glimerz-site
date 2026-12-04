@@ -5,7 +5,7 @@ date: 2026-11-09T00:00:00.000+05:00
 description: Explore kitchen backsplash materials, colours, tile patterns and
   installation tips. Learn how to choose a practical, beautiful backsplash for
   your kitchen.
-image: /images/kitchen-27.jpg
+image: /images/kitchen-27.webp
 categories:
   - Kitchen Accessories
 guest_post: false
