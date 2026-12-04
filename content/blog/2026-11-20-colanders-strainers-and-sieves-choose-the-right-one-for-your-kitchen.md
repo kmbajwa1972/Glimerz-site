@@ -93,7 +93,7 @@ Sieves are available in different designs. Traditional bowl-shaped sieves are co
 
 If you bake regularly, a medium-sized sieve is a practical addition to your kitchen. Occasional bakers may find that a suitable fine-mesh strainer already covers many of their needs.
 
-![](/images/sieve-01.jpg)
+![](/images/sieve-01.webp)
 
 ## Three Tools That Cover Most Everyday Kitchen Tasks
 
