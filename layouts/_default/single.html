@@ -73,9 +73,9 @@
     <div class="author-note">Glimerz Editorial Team reviews articles for usefulness, clarity, originality, and relevance before publication. <a href="/editorial-policy/">Read our editorial policy.</a></div>
     {{ if .Params.image }}
       {{ if .Params.hero_link }}
-        <a class="feat-img-link" href="{{ .Params.hero_link }}" target="_blank" rel="nofollow sponsored noopener" aria-label="Shop the featured product on Amazon"><img class="feat-img" src="{{ .Params.image }}" alt="{{ .Title }}"></a>
+        <a class="feat-img-link" href="{{ .Params.hero_link }}" target="_blank" rel="nofollow sponsored noopener" aria-label="Shop the featured product on Amazon"><img class="feat-img" src="{{ .Params.image }}" alt="{{ .Params.image_alt | default .Title }}"></a>
       {{ else }}
-        <img class="feat-img" src="{{ .Params.image }}" alt="{{ .Title }}">
+        <img class="feat-img" src="{{ .Params.image }}" alt="{{ .Params.image_alt | default .Title }}">
       {{ end }}
     {{ end }}
     <div class="content">
