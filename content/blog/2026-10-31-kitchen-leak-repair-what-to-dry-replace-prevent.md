@@ -5,7 +5,7 @@ date: 2026-10-31T12:57:00.000+05:00
 description: A kitchen leak doesn't always mean a complete renovation. Discover
   which materials can be saved, what needs replacing, and how to prevent future
   water damage.
-image: /images/sink-03.jpg
+image: /images/sink-03.webp
 categories:
   - Kitchen Accessories
 guest_post: true
