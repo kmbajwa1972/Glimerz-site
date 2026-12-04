@@ -6,6 +6,7 @@ description: A kitchen leak doesn't always mean a complete renovation. Discover
   which materials can be saved, what needs replacing, and how to prevent future
   water damage.
 image: /images/sink-03.webp
+image_alt: Rustic wooden kitchen with a sink beneath a window and open, damaged lower cabinets
 categories:
   - Kitchen Accessories
 guest_post: true
