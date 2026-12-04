@@ -32,7 +32,6 @@ Rice expands as it absorbs water, so never fill the inner pot beyond the manufac
 
 **Multifunction mini cookers** are intended for more than rice alone. Some include a steaming tray or programmes for porridge, soup, or other one-pot meals. These can be useful in a small kitchen where one appliance needs to perform several jobs. Before choosing one, check the usable capacity for each function. A cooker that handles a small quantity of rice may have a different practical limit when used for steaming or another recipe.
 
-![](/images/mini-rice-cooker-types.jpg)
 
 ## Which Features Are Worth Paying For?
 
@@ -60,7 +59,6 @@ Think about storage as well. Some compact models have a carrying handle or a cor
 
 Do not overlook the location of the steam outlet. During cooking, hot steam needs space to escape. Position the appliance according to the safety instructions and keep hands, cabinets, walls, and other items clear of the steam path.
 
-![](/images/mini-rice-cooker-parts.jpg)
 
 ## Cleaning and Everyday Care
 
