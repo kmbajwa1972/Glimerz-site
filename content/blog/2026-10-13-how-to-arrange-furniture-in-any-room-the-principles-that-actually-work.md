@@ -5,6 +5,7 @@ description: Not sure where your furniture should go? Use these practical
   living-room, bedroom, and open-plan layout examples to make seating more
   comfortable and keep everyday routes clear.
 image: /images/home-26.webp
+image_alt: Neutral bedroom with a cream upholstered bed, pale wood wardrobes, bedside table and matching bench
 categories:
   - Home Decor
 guest_post: false
