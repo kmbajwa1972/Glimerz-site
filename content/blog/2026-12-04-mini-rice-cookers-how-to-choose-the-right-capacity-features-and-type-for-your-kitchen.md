@@ -88,7 +88,7 @@ A mini rice cooker can be a practical choice if you prepare small portions, have
 
 Before making a decision, compare the usable capacity, cooking programmes, inner-pot care instructions, cleaning requirements, dimensions, warranty, and availability of replacement parts. Read the manual or product specifications where possible, rather than relying only on promotional descriptions.
 
-![White Dash compact rice cooker with glass lid and simple cook and warm controls](/images/rice-002.jpg)
+<img src="/images/rice-002.jpg" alt="White Dash compact rice cooker with glass lid and simple cook and warm controls" style="display: block; width: 70%; height: auto; margin: 0 auto;">
 
 ## Final Thoughts
 
