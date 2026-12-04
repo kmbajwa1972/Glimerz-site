@@ -53,7 +53,7 @@ jobs:
           sha=os.environ["SHA"]
           if not before or before == "0"*40:
               print("build=true")
-              with open(os.environ["GITHUB_OUTPUT"],"a") as f: f.write("build=true\\n")
+              with open(os.environ["GITHUB_OUTPUT"],"a") as f: f.write("build=true\n")
               sys.exit(0)
           paths=subprocess.check_output(
               ["git","diff","--name-only","--diff-filter=AM",before,sha,"--","content/blog/*.md"],
@@ -78,12 +78,12 @@ jobs:
                           return text
                       front=lines[1:end]
                       kept=[line for line in front if not line.startswith(("image:","image_alt:"))]
-                      return "\\n".join([lines[0],*kept,lines[end:][0],*lines[end+1:]])
+                      return "\n".join([lines[0],*kept,lines[end:][0],*lines[end+1:]])
                   if strip_image_metadata(old.stdout) != strip_image_metadata(new):
                       build=True
                       break
           with open(os.environ["GITHUB_OUTPUT"],"a") as f:
-              f.write(f"build={'true' if build else 'false'}\\n")
+              f.write(f"build={'true' if build else 'false'}\n")
           print("Video build required." if build else "Metadata-only maintenance edit; video build skipped.")
           PY
 
