@@ -17,7 +17,6 @@ We prioritize practical explanations, original observations, useful comparisons,
 
 When we recommend a product, it is presented as an optional resource rather than the purpose of the article. Product information such as price, availability, specifications, and retailer policies can change, so readers should confirm current details on the retailer's website before purchasing.
 
-Some product links are affiliate links. Glimerz may earn a commission from qualifying purchases at no additional cost to the reader. Affiliate relationships do not determine our editorial conclusions.
 
 ## Sponsored and Guest Content
 
