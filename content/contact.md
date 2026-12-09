@@ -1,7 +1,7 @@
 ---
 title: "Contact Us"
 layout: "static"
-description: "Get in touch with the Glimerz team."
+description: "Contact Glimerz with questions, article feedback, product suggestions, or partnership enquiries. Email our team and we aim to reply within a few business days."
 ---
 We'd love to hear from you — whether it's a question, a product suggestion, feedback on a post, or a partnership inquiry.
 
