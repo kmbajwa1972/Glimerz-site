@@ -1,5 +1,5 @@
 {{- $baseTitle := .Title | replaceRE `(?i)\s*\|\s*Glimerz$` "" | strings.TrimSpace -}}
-{{- $seoTitle := printf "%s | Glimerz" ($baseTitle | truncate 48) -}}
+{{- $seoTitle := printf "%s | Glimerz" $baseTitle -}}
 {{- if .IsHome -}}
   {{- $seoTitle = "Glimerz | Aesthetic Home & Kitchen Ideas" -}}
 {{- else if eq .Kind "taxonomy" -}}
@@ -17,7 +17,7 @@
 {{- else if .IsPage -}}
   {{- if .Summary -}}{{- $desc = .Summary | plainify | truncate 160 -}}{{- end -}}
 {{- end -}}
-{{- $desc = $desc | plainify | htmlUnescape | strings.TrimSpace | truncate 155 -}}
+{{- $desc = $desc | plainify | htmlUnescape | strings.TrimSpace | truncate 155 "" -}}
 {{- $img := "images/logo.jpg" | absURL -}}
 {{- if .Params.image -}}{{ $img = .Params.image | absURL }}{{- end -}}
 {{- $keywords := "home decor, kitchen accessories, kitchen ideas, home inspiration, kitchen storage, home decor ideas" -}}
