@@ -74,7 +74,7 @@ Check groceries for damaged packaging, small holes, fine dust or webbing. Give p
 
 If a package looks suspicious, keep it away from other food and return or discard it rather than storing it with your regular supplies.
 
-If you buy dry goods in bulk, inspect them carefully before storage. Some people also use freezing as an additional precaution for susceptible dry goods, following reliable food-storage guidance for the particular product.
+If you buy dry goods in bulk, inspect them carefully before storage. For older dry foods that you are unsure are infested, the [University of Minnesota Extension recommends freezing them at 0°F for at least four days](https://extension.umn.edu/garden-and-home/home-maintenance/household-insects/pantry-pests-insects-found-stored-food). The Extension notes that this treatment kills eggs and insects. Do not keep food that is visibly infested; discard it and clean the storage area thoroughly.
 
 ## 6. Overlooking Cracks and Hidden Corners
 
@@ -101,6 +101,11 @@ Avoid spraying insecticides directly onto food-storage shelves, food containers 
 Keeping pantry pests away does not require expensive organizers or complicated cleaning routines. It comes down to a few consistent habits: secure food containers, inspect groceries, clean spills promptly and check older products regularly.
 
 A pantry kept this way is a less inviting place for pests. More importantly, it makes it easier to notice a problem early, protect your food and keep your kitchen organized.
+
+
+## Source
+
+University of Minnesota Extension. “[Pantry pests: Insects found in stored food](https://extension.umn.edu/garden-and-home/home-maintenance/household-insects/pantry-pests-insects-found-stored-food).” Guidance on identifying, preventing and controlling pantry pests.
 
 - - -
 
