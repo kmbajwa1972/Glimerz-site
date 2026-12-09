@@ -31,7 +31,7 @@ A quick measurement list is enough:
 * Clearance beside and in front of the unit
 * Location of nearby outlets or lighting
 
-  ![](/images/bookshelf-01.jpg)
+  ![A wooden bookshelf styled with upright books, a small potted plant, an open book, and decorative objects. ](/images/bookshelf-01.jpg)
 
 
 
