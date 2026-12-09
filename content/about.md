@@ -17,11 +17,6 @@ Our aim is to provide useful information first. Product recommendations are opti
 
 For more detail, see our [Editorial Policy](/editorial-policy/).
 
-## Products and Affiliate Links
-
-When we feature a product, we try to explain why it may be useful and how it fits the topic being discussed. Product prices, availability, specifications, and retailer policies can change, so readers should confirm current information before purchasing.
-
-Some links are affiliate links. Glimerz is an Amazon Associate and may earn from qualifying purchases at no additional cost to the reader. Affiliate relationships do not determine our editorial conclusions.
 
 ## Sponsored and Guest Content
 
