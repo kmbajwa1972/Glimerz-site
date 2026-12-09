@@ -54,6 +54,22 @@ jobs:
           image_dir = Path("public/images")
           for source_name, (output_name, max_width, quality) in images.items():
               source = image_dir / source_name
+
+              # The Glimerz AI homepage tile may have been converted to WebP.
+              # Prefer that source; otherwise use the existing Glimerz thumbnail
+              # so a missing legacy JPG does not block the whole site deployment.
+              if source_name == "AI-piro4d.jpg" and not source.exists():
+                  webp_source = image_dir / "AI-piro4d.webp"
+                  fallback_source = image_dir / "glimerz-home-thumb.jpg"
+                  if webp_source.exists():
+                      source = webp_source
+                  elif fallback_source.exists():
+                      source = fallback_source
+                      print("Warning: AI-piro4d source not found; using glimerz-home-thumb.jpg for the homepage AI tile.")
+
+              if not source.exists():
+                  raise FileNotFoundError(f"Required homepage image is missing: {source}")
+
               output = image_dir / output_name
               with Image.open(source) as image:
                   image = image.convert("RGB")
@@ -61,7 +77,8 @@ jobs:
                       height = round(image.height * max_width / image.width)
                       image = image.resize((max_width, height), Image.Resampling.LANCZOS)
                   image.save(output, "WEBP", quality=quality, method=6)
-              print(f"{source.name}: {source.stat().st_size:,} bytes -> {output.name}: {output.stat().st_size:,} bytes ({image.width}x{image.height})")
+                  dimensions = image.size
+              print(f"{source.name}: {source.stat().st_size:,} bytes -> {output.name}: {output.stat().st_size:,} bytes ({dimensions[0]}x{dimensions[1]})")
           PY
 
       - name: Upload artifact
