@@ -30,7 +30,7 @@ Transfer dry goods into clean containers with tight-fitting lids as soon as prac
 
 Before transferring food, inspect it for fine webbing, tiny insects, larvae or unusual material. If you find signs of infestation, keep the package separate and do not mix its contents with other food.
 
-![](/images/pest-01.jpg)
+![Clear glass jars of rice, grains, lentils, pasta and other dry foods arranged on pantry shelves](/images/pest-01.jpg)
 
 ## 2. Ignoring Small Spills and Crumbs
 
@@ -64,7 +64,7 @@ Once a month, check the less frequently used shelves. Look for webbing around pa
 
 This routine helps prevent forgotten food from becoming a source of trouble.
 
-![](/images/pest-03.png)
+![A person wiping a pantry shelf beside a spray bottle, next to neatly labelled jars of rice, pasta, oats, flour, lentils, beans and sugar](/images/pest-03.png)
 
 ## 5. Bringing Pantry Pests Home with Groceries
 
@@ -94,7 +94,7 @@ Remove everything from the affected cupboard. Vacuum corners, shelf joints and g
 
 Avoid spraying insecticides directly onto food-storage shelves, food containers or kitchen utensils. If the infestation continues despite careful cleaning and removal of affected food, consider seeking advice from a qualified pest-control professional.
 
-![](/images/pest-04.png)
+![A person pouring cereal from a glass jar into a labelled container, with pantry shelves of dry food stored in sealed containers](/images/pest-04.png)
 
 ## A Pantry That Is Harder for Pests to Invade
 
