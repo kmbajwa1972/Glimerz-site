@@ -1,4 +1,4 @@
-{{- $baseTitle := .Title | replaceRE "(?i)\s*\|\s*Glimerz$" "" | strings.TrimSpace -}}
+{{- $baseTitle := .Title | replaceRE `(?i)\s*\|\s*Glimerz$` "" | strings.TrimSpace -}}
 {{- $seoTitle := printf "%s | Glimerz" ($baseTitle | truncate 48) -}}
 {{- if .IsHome -}}
   {{- $seoTitle = "Glimerz | Aesthetic Home & Kitchen Ideas" -}}
