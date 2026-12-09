@@ -12,6 +12,7 @@
   "author": { "@type": "Organization", "name": {{ if .Params.author }}{{ .Params.author | jsonify }}{{ else }}{{ "Glimerz Editorial Team" | jsonify }}{{ end }} },
   "publisher": {
     "@type": "Organization",
+    "@id": "https://glimerz.com/#organization",
     "name": "Glimerz",
     "url": "https://glimerz.com",
     "logo": { "@type": "ImageObject", "url": {{ "images/logo.jpg" | absURL | jsonify }}, "width": 200, "height": 200 }
@@ -26,10 +27,15 @@
 {
   "@context": "https://schema.org",
   "@type": "{{ if .IsHome }}WebSite{{ else }}WebPage{{ end }}",
-  "name": {{ if .Title }}{{ .Title | jsonify }}{{ else }}"Glimerz"{{ end }},
+  "name": {{ if .IsHome }}"Glimerz"{{ else if .Title }}{{ .Title | jsonify }}{{ else }}"Glimerz"{{ end }},
   "url": {{ .Permalink | jsonify }},
-  "description": {{ if .Params.description }}{{ .Params.description | jsonify }}{{ else }}"Curated home decor and kitchen inspiration, practical guidance, and carefully selected product recommendations."{{ end }},
-  "publisher": { "@type": "Organization", "name": "Glimerz", "url": "https://glimerz.com" }
+  "description": {{ if .Params.description }}{{ .Params.description | jsonify }}{{ else if .IsHome }}"Discover Glimerz for thoughtful home decor inspiration, practical kitchen ideas, product guides, and everyday ways to make your spaces work beautifully."{{ else }}"Glimerz shares practical home and kitchen inspiration, helpful guides, and creative tools for planning everyday spaces."{{ end }},
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://glimerz.com/#organization",
+    "name": "Glimerz",
+    "url": "https://glimerz.com"
+  }
 }
 </script>
 {{ end }}
