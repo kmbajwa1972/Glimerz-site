@@ -5,6 +5,7 @@ date: 2026-11-27T20:00:00.000+05:00
 description: Plan a gallery wall with confidence. Learn how to choose frames,
   balance sizes, test layouts, space artwork, and hang everything safely.
 image: /images/gallery-01.jpg
+image_alt: A gallery wall of botanical and abstract prints above a teal sofa, with pastel cushions, a floor lamp, and a woven hanging basket.
 categories:
   - Home Decor
 guest_post: false
