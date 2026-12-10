@@ -107,7 +107,7 @@ Another mistake is choosing a material based only on its purchase price. The fin
 
 Poor installation can also spoil an otherwise excellent design. Uneven tile spacing, badly finished corners and poorly positioned electrical sockets are difficult to ignore once the kitchen is complete. Use an experienced installer, confirm the layout before work begins and inspect the finished surface before making the final payment.
 
-![](/images/kitchen-27-01.jpg)
+![A bright modern kitchen with white shaker cabinets, a black-and-white patterned tile backsplash, open wooden shelves, stainless steel appliances, and a large grey island sink]
 
 ## The Final Word
 
