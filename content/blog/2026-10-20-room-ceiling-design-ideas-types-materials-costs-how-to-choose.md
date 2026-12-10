@@ -73,7 +73,7 @@ Best for: Utility areas, selected kitchens, covered spaces, and budget-conscious
 
 ## 5. Wooden Ceilings: Natural Warmth and Texture
 
-![](/images/wooden-ceiling.jpg)
+![A warm wood-paneled ceiling with recessed spotlights, concealed amber cove lighting, and a dark ceiling fan above a modern living room]
 
 Wooden ceilings introduce natural texture and warmth that can make a room feel more welcoming. The design might use solid timber, engineered wood, veneer panels, or decorative slats, depending on the budget and the intended look. Light wood often suits Scandinavian and minimalist interiors, while darker finishes can complement classic or dramatic spaces.
 
