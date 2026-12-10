@@ -73,7 +73,7 @@ Not every shelf needs all three. An almost entirely book-filled shelf can provid
 
 The goal is variation without randomness. If every shelf follows exactly the same formula, the bookcase can look repetitive. If every shelf is completely different, the unit can lose cohesion.
 
-![](/images/bookshelf-03.jpg)
+![White built-in bookshelves displaying books and decorative objects beneath ornate ceiling moulding](/images/bookshelf-03.jpg)
 
 
 
