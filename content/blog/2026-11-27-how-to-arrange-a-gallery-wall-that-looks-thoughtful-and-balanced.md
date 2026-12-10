@@ -70,7 +70,7 @@ As you build the grouping:
 
 The arrangement does not need to be perfectly symmetrical. It should simply feel balanced when viewed as one complete composition.
 
-![](/images/gallery-03.jpg)
+![Gallery wall of framed typography, line art, and botanical prints above a desk decorated with a potted succulent, globe, books, figurines, and a desk lamp](/images/gallery-03.jpg)
 
 ### Make a Narrow Wall Work
 
