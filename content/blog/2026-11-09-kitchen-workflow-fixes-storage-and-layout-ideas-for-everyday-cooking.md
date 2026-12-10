@@ -30,7 +30,7 @@ Test it with one familiar meal — pasta, a stir-fry, anything you could make wi
 
 Cabinets encourage storing things by size: all the bowls together, all the pans together. Cooking works better when things are stored by task. Build three zones around the three anchor points, and put everything a zone needs inside it.
 
-![](/images/zone-the-kitchen.webp)
+![A well-organized kitchen workspace with wooden open shelves around a wide window, neatly arranged bowls and dishes, wall-mounted knives, a sink, and countertop appliances]
 
 The prep zone sits next to the sink, with a clear stretch of counter. It holds knives, cutting boards, mixing bowls, a peeler, and a small bin for scraps. Aim for a clear stretch at least wide enough for two cutting boards side by side, so you can chop and assemble without shuffling things around.
 
