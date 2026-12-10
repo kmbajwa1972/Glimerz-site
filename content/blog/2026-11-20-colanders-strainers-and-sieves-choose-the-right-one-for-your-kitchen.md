@@ -6,6 +6,7 @@ description: Difference between colanders, strainers, and sieves, how to choose
   the right kitchen tool, and which types are most useful for everyday cooking
   and baking.
 image: /images/colanders-03.jpg
+image_alt: A stainless steel colander filled with red and yellow tomatoes, fresh leafy greens, and a carrot, resting on grass outdoors.
 categories:
   - Kitchen Accessories
 guest_post: false
