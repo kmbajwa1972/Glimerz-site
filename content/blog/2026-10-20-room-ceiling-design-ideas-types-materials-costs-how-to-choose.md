@@ -59,7 +59,7 @@ Best for: Decorative living rooms, formal dining spaces, and interiors where cus
 
 ## 4. PVC Ceiling Panels: Practical and Easy to Maintain
 
-![](/images/pvc-ceiling-panels.jpg)
+![A modern living room with white PVC ceiling panels, warm recessed cove lighting, spotlights, and a central ceiling fan above a beige sectional sofa]
 
 PVC ceiling panels are lightweight plastic panels available in different colours, patterns, and finishes. Some imitate wood or other materials, while others have a plain, smooth appearance. They are often considered for spaces where simple cleaning and resistance to occasional moisture are useful.
 
