@@ -29,7 +29,7 @@ It is also worth considering who uses the kitchen. A household that cooks severa
 
 There is no single material that works best in every kitchen. The right choice depends on your budget, cooking habits, existing finishes and willingness to maintain the surface.
 
-![](/images/kitchen-27-02.jpg)
+![A modern kitchen counter with a marble-look backsplash, bright under-cabinet lighting, dark upper cabinets, potted herbs, wooden utensils, and a compact cooktop]
 
 ### Ceramic and Porcelain Tiles
 
