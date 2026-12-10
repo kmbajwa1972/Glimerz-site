@@ -44,7 +44,7 @@ Then sort everyday from occasional. Items you used in the last week earn a front
 
 Start by relocating, not by buying. Move the items you use most frequently to their appropriate zones before spending money on any organiser. Most storage problems are location problems in disguise: a drawer that never closes is often holding things that belong somewhere else.
 
-![](/images/storage-fixes.webp)
+![An organized kitchen drawer with separate compartments neatly holding copper and stainless steel cutlery, knives, and small utensils]
 
 Use vertical space before adding containers. Ladles, measuring cups, and tongs hang well from a rail or hooks inside a cabinet door or on a bare stretch of wall. Lids, baking trays, and cutting boards store best on their sides, standing upright like books, instead of stacked flat where the one you want is always at the bottom. A shelf riser inside a deep cabinet creates a second level for plates or mugs.
 
