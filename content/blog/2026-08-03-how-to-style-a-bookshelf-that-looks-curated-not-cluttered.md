@@ -109,7 +109,7 @@ A small trailing plant can soften the straight lines of a bookcase, but plant pl
 
 Check the plant's mature size before buying it. A plant that is six inches wide today may eventually need considerably more space. If the shelf is deep enough, use a waterproof saucer or suitable tray to protect the surface.
 
-![](/images/bookshelf-04.jpg)
+![Warmly illuminated dark wood bookshelves displaying rows of colorful hardback books, with some books stacked horizontally and others leaning](/images/bookshelf-04.jpg)
 
 
 
