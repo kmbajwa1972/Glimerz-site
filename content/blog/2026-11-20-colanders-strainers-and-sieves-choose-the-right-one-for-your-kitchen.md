@@ -69,7 +69,7 @@ For most home kitchens, a medium-sized fine-mesh strainer is a useful starting p
 
 When buying one, pay attention to the frame and handle. The mesh should be firmly attached, without loose wires or gaps around the edges. A comfortable handle and a stable resting hook can also make everyday use easier.
 
-![](/images/colander-02.jpg)
+![A white perforated colander filled with dark purple and green grapes, resting on a kitchen counter](/images/colander-02.jpg)
 
 ## Caring for Mesh Strainers
 
