@@ -101,7 +101,7 @@ Best for: Contemporary interiors, workspaces, utility areas, and projects that b
 
 ## 7. Stretch Ceilings: A Smooth, Contemporary Finish
 
-![](/images/stretch-ceiling.jpg)
+![A glossy stretch ceiling with a smooth reflective central panel, recessed spotlights, and warm illuminated perimeter coves above a contemporary living room]
 
 Stretch ceilings use a specially manufactured membrane fitted to a perimeter track. Depending on the product, the finish can be matte, satin, glossy, coloured, or printed. Some systems can also create a translucent effect when paired with suitable lighting.
 
