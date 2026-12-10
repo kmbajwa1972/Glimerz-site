@@ -31,7 +31,7 @@ Best for: Small rooms, rental properties, modest renovation budgets, and homeown
 
 ## 2. Gypsum and Plasterboard False Ceilings
 
-![](/images/gypsum-plasterboard-false-ceiling.jpg)
+![Modern living room with a layered gypsum false ceiling, warm recessed cove lighting, spotlights, and a ceiling fan above a beige sectional sofa](/images/gypsum-plasterboard-false-ceiling.jpg)
 
 Gypsum and plasterboard systems are popular for modern interiors because they allow designers to create straight edges, recessed sections, suspended panels, and concealed lighting details. A false ceiling is installed below the main structural ceiling, creating a space that can accommodate suitable wiring and other services when properly planned.
 
