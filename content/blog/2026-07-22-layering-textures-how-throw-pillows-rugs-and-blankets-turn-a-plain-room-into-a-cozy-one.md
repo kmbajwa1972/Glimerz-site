@@ -3,6 +3,7 @@ title: "How to Layer Textures in a Room with Rugs, Pillows and Throws"
 date: 2026-07-22T09:49:00.000-07:00
 description: "A room can feel flat even with good furniture and color. See how rugs, fabrics, curtains and natural materials add warmth and depth without adding more color."
 image: /images/home-07.jpg
+image_alt: "A bright bedroom with a sloped wooden ceiling, blue curtains, white bedding, and a vibrant blue quilt."
 categories:
   - Home Decor
 guest_post: false
