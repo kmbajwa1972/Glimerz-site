@@ -40,7 +40,7 @@ A simple timer may be enough if you usually cook one dish at a time. If you regu
 
 Timers are reminders rather than guarantees. Different ovens, pans, ingredient sizes, and cooking quantities can affect how quickly food cooks. When the alarm sounds, check the food itself and follow the recipe's instructions instead of assuming that the cooking process is always complete.
 
-![](/images/kitchen-27-01.jpg)
+![A bright modern kitchen with white shaker cabinets, a black-and-white patterned tile backsplash, open wooden shelves, stainless steel appliances, and a large grey island sink]
 
 ## Check Food Temperature Instead of Guessing
 
