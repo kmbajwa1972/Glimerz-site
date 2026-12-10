@@ -70,4 +70,4 @@ What should change by Monday? Fewer steps per meal, because the things you need 
 
 Fix the workflow first and shop second. Buy an organiser only after you have improved the layout. That way, you will know exactly what you need and can spend your money on a solution that genuinely makes cooking easier.
 
-![](/images/weekend-plan.webp)
+![A spacious kitchen with blue-grey cabinets, white subway-tile backsplash, and a wooden island topped with fresh vegetables, fruit, and herbs ready for meal preparation]
