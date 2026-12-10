@@ -45,7 +45,7 @@ Best for: Living rooms, bedrooms, and selected hallways where a refined finish a
 
 ## 3. POP Ceilings: Decorative Shapes and Traditional Details
 
-![](/images/pop-decorative-ceiling.jpg)
+![An ornate plaster ceiling with layered circular and rectangular mouldings, warm concealed lighting, recessed spotlights, and a central ceiling fan in an elegant living room]
 
 POP, or plaster of Paris, is used to create decorative ceiling details, mouldings, borders, and shaped features. It can suit homes that favour traditional ornamentation as well as modern interiors that use restrained curves or geometric patterns. POP is often applied over a suitable supporting structure or used to form decorative elements, depending on the design and installation method.
 
