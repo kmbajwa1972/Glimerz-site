@@ -81,7 +81,7 @@ Herringbone patterns introduce movement and work particularly well as a feature 
 
 Think about the overall scale of the room before choosing a design. Very small decorative tiles can look busy across a large wall, while oversized patterns may overwhelm a compact kitchen. A sample board or a simple digital mock-up can help you understand how the pattern will look across the actual installation area.
 
-![](/images/kitchen-27-04.jpg)
+![A compact bright kitchen with white square-tile backsplash, stainless steel range hood, wooden open shelves holding dishes and glasses, and a wood countertop beside the sink]
 
 ## How High Should a Kitchen Backsplash Be?
 
