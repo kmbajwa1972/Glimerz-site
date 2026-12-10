@@ -68,7 +68,7 @@ You do not need professional knife skills to benefit from this habit. Take a mom
 
 Good preparation also makes cooking more organised. Measuring ingredients, washing vegetables, and preparing the required utensils before heating the pan can reduce last-minute interruptions. Keep raw meat and its utensils separate from ready-to-eat foods, and clean work surfaces appropriately between tasks.
 
-![](/images/kitchen-27-02.jpg)
+![A modern kitchen counter with a marble-look backsplash, bright under-cabinet lighting, dark upper cabinets, potted herbs, wooden utensils, and a compact cooktop]
 
 ## Store Ingredients Properly to Reduce Waste
 
