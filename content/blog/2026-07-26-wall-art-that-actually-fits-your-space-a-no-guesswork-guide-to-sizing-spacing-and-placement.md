@@ -4,6 +4,7 @@ title: "Wall Art That Actually Fits Your Space: A No-Guesswork Guide to Sizing,
 date: 2026-07-26T10:34:00.000-07:00
 description: A practical wall-art sizing and placement guide with measurements for sofas, beds, consoles, gallery walls, and narrow spaces, plus simple methods for spacing, lighting, and choosing between art and mirrors.
 image: /images/home-09.jpg
+image_alt: "A father and young child arranging framed artwork on a wall in a bright room, with a horse print, botanical illustrations, and books nearby."
 categories:
   - Home Decor
 guest_post: false
