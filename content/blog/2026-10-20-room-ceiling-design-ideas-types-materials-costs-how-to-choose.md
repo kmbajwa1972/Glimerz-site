@@ -115,7 +115,7 @@ Best for: Modern living rooms, bedrooms, and selected feature spaces where a sea
 
 ## 8. Exposed Concrete Ceilings: An Industrial, Minimalist Look
 
-![](/images/exposed-concrete-ceiling.jpg)
+![Modern living room with an exposed concrete ceiling, black track lighting, a ceiling fan, and a beige sectional sofa](/images/exposed-concrete-ceiling.jpg)
 
 An exposed concrete ceiling leaves the structural surface visible instead of concealing it behind plasterboard or another finish. The result can feel architectural, modern, and deliberately understated. It is especially effective in loft-inspired interiors and spaces that combine concrete with wood, textiles, and warm lighting.
 
