@@ -30,7 +30,7 @@ Although these kitchen tools are sometimes used interchangeably, their designs a
 
 The names sometimes overlap in everyday kitchen use, but understanding their main functions makes it easier to select the right one.
 
-![](/images/colanders-01.jpg)
+![Fresh leafy greens resting in a red perforated colander on a bright kitchen counter](/images/colanders-01.jpg)
 
 ## Choosing the Right Colander
 
