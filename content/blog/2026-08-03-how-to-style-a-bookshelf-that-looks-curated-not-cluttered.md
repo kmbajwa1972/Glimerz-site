@@ -5,6 +5,7 @@ description: A practical bookshelf styling guide covering book arrangement,
   scale, negative space, lighting, plant placement, and simple editing rules so
   your shelves feel personal rather than overcrowded.
 image: /images/bookshelf-02.jpg
+image_alt: A large white built-in bookshelf displaying rows of colorful books and decorative black bird sculptures beside a bright window with a silver desk lamp.
 categories:
   - Home Decor
 guest_post: false
