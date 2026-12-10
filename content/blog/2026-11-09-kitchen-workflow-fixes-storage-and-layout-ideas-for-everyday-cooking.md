@@ -58,7 +58,7 @@ A lit prep area changes more than a new gadget. When you can see what you are ch
 
 Then protect the counter. The rule is simple: if an appliance was not used in the last week, it does not live on the counter. The kettle or coffee maker that runs every morning earns its spot. The blender, food processor, and stand mixer go in a cabinet and come out when needed. Counters are for working, not for displaying everything you own.
 
-![](/images/lighting-counter.webp)
+![A kitchen counter illuminated by warm under-cabinet lighting, with a toaster, small potted plant, sink, and dark cabinets beside a window]
 
 ## A One-Weekend Plan
 
