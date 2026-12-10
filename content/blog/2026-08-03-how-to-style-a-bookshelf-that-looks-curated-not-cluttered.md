@@ -143,7 +143,7 @@ Now step back. If the bottom two shelves look much heavier than the top three, m
 
 Finally, use the phone-camera test. Photograph the bookcase from the doorway and from the main seating position. What looks balanced from six inches away can look crowded from across the room.
 
-![](/images/bookshelf-05.jpg)
+![Modern black metal and wood bookshelf styled with colorful books, a wooden lion sculpture, a trailing green plant, and decorative objects](/images/bookshelf-05.jpg)
 
 
 
