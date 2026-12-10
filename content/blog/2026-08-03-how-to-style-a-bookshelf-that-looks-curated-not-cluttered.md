@@ -198,7 +198,7 @@ Lighting should support the room rather than turn the bookcase into a stage set.
 9. Photograph the finished arrangement from the room's normal viewing position.
 10. Stop when it feels balanced; do not keep adding things simply because a shelf is still visible.
 
-    ![](/images/bookshelf-06.jpg)
+    ![Rustic wooden bookshelf built into a log cabin wall, displaying books beside a large mirror reflecting the timber interior and a small yellow toy van](/images/bookshelf-06.jpg)
 
 
 
