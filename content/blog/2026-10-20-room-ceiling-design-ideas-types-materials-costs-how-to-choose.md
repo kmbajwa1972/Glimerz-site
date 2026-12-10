@@ -87,7 +87,7 @@ Best for: Bedrooms, living rooms, studies, and feature areas where texture and a
 
 ## 6. Metal Ceilings: Clean Lines and Long-Term Durability
 
-![](/images/metal-ceiling.jpg)
+![A modern living room with metallic ceiling panels arranged in long sections, recessed spotlights, warm cove lighting, and a central ceiling fan]
 
 Metal ceilings can be made from materials such as aluminium or steel and are available in linear slats, square panels, and other modular forms. They are often associated with offices, retail spaces, and contemporary commercial interiors, although carefully selected designs can also work in modern homes.
 
