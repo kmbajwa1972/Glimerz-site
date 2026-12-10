@@ -55,7 +55,7 @@ Stainless steel is commonly associated with professional kitchens, but it can al
 
 The disadvantage is that fingerprints, water marks and scratches may be visible, depending on the finish. Stainless steel can also make a kitchen feel more commercial if it is used extensively. Combining it with warm wood, softer colours or natural textures can create a more balanced result.
 
-![](/images/kitchen-27-03.jpg)
+![A contemporary kitchen with pale lavender and white cabinets, a glossy black breakfast counter, two bar stools, glass pendant lights, and a light backsplash]
 
 ### Solid-Surface and Large-Format Panels
 
