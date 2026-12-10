@@ -3,6 +3,7 @@ title: "Setting Up a Patio Bar: Everything You Need for Effortless Outdoor Enter
 date: 2026-07-23T11:28:00.000-07:00
 description: A practical patio bar planning guide covering space, layout, cooling, storage, lighting, seating, weather protection, and a simple setup checklist for easier outdoor entertaining.
 image: /images/home-08.jpg
+image_alt: "A red apple and cocktail glasses arranged on a silver tray against a dark background, with decorative cocktail picks in a glass."
 categories:
   - Home Decor
 guest_post: false
