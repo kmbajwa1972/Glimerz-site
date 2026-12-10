@@ -3,6 +3,7 @@ title: "Coffee and Tea Station Ideas for a More Organized Kitchen"
 date: 2026-08-03T07:47:00.000-07:00
 description: "A practical coffee and tea station guide covering location, counter space, equipment, storage, mug display, power and water access, and small-kitchen layouts."
 image: /images/coffee-cup-on-kitchen-counter-with-scattered-beans-and-green.jpg
+image_alt: A takeaway coffee cup with a corrugated sleeve sits on a kitchen counter scattered with coffee beans, beside a small succulent plant.
 categories:
   - Kitchen Accessories
 guest_post: false
