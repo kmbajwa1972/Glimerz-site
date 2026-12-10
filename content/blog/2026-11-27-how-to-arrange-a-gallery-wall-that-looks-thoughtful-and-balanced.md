@@ -28,7 +28,7 @@ For artwork that is not positioned above furniture, placing the centre of the gr
 
 If you are still deciding between one large artwork and a collection, see our [wall art sizing and placement guide](/blog/2026-07-26-wall-art-that-actually-fits-your-space-a-no-guesswork-guide-to-sizing-spacing-and-placement/).
 
-![](/images/gallery-02.jpg)
+![Gallery wall of assorted framed prints and photographs above a light-colored sofa, with a modern multi-shade pendant light hanging in front](/images/gallery-02.jpg)
 
 ## Choose Frames That Belong Together
 
