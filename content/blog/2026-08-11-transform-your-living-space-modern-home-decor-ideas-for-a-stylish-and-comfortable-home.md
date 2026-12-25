@@ -8,11 +8,13 @@ categories:
 guest_post: false
 products:
   - 
+    product_name: Decorative pieces for living room.
     photo: https://m.media-amazon.com/images/I/81xlIuXFUKL._AC_SL1500_.jpg
   - product_name: Furniture pads for hardwood floors.
     photo: https://m.media-amazon.com/images/I/81j4UGv6sWL._AC_SL1500_.jpg
 mid_products:
   - 
+    product_name: Woven baskets for storage.
     photo: https://m.media-amazon.com/images/I/81J1cB-90WL._SL1500_.jpg
   - product_name: Indoor plants live houseplants.
     photo: https://m.media-amazon.com/images/I/61KxOrFWjHL._AC_SL1500_.jpg
