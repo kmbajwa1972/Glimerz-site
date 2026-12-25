@@ -11,17 +11,13 @@ categories:
 guest_post: false
 products:
   - product_name: 100% Cotton Sateen Quilt Set | Silky Soft & Breathable |
-    affiliate_link: https://a.co/d/05eiRETM?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/I/81lvz1LupUL._AC_SL1500_.jpg
   - product_name: Ceramic Ribbed Vase Set.
-    affiliate_link: https://amzn.to/4zsOqSP?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/I/61-BzTCl1zL._AC_SL1500_.jpg
 mid_products:
   - product_name: Jute or Wool Area Rug.
-    affiliate_link: https://a.co/d/0585rf4h?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/I/91ezAeN5CmL._AC_SL1500_.jpg
   - product_name: Warm White LED Floor Lamp.
-    affiliate_link: https://a.co/d/05QD0fdz?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/I/61W7wZE50CL._AC_SL1500_.jpg
 ai_promo: ""
 ---
@@ -215,5 +211,3 @@ Before buying anything, ask:
 Cozy minimalism is not a shopping list and it is not a requirement to make every room beige. It is a way of editing a small space so that the furniture fits, the walking paths work, storage is controlled, and the remaining materials and objects have room to be appreciated. Start with measurements and circulation. Then establish a restrained color relationship, add useful layers of lighting and texture, connect furniture with an appropriately sized rug, and choose only a few decorative pieces that contribute something meaningful.
 
 Most importantly, make changes in stages. Live with the room after each improvement. If the space already feels balanced and useful, you do not need another accessory simply because an empty surface remains.
-
-**Affiliate disclosure:** This article contains affiliate links. If you purchase through one of these links, Glimerz may earn a commission at no additional cost to you. Product suggestions are included because they relate to the decorating decisions discussed above and do not determine our editorial recommendations.
