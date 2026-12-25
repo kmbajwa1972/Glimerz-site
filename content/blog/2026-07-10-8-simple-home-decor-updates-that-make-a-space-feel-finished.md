@@ -7,13 +7,11 @@ categories:
   - Home Decor
 guest_post: false
 products:
-  - affiliate_link: 
-    photo: https://m.media-amazon.com/images/I/61fceMlXlPL._AC_SX522_.jpg
+  - 
     product_name: 4-Pack Dimmable LED Under Cabinet Lights, 3 Color Temperatures
 keywords: home decor updates, home decor ideas, interior design tips, room makeover, layered lighting, area rug
 mid_products:
-  - affiliate_link: 
-    photo: https://m.media-amazon.com/images/I/81YztU89iLL._AC_SL1500_.jpg
+  - 
     product_name: 5x7 Washable Area Rug for Living Room
 ai_promo: room
 ---
