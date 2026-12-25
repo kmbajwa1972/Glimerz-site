@@ -8,17 +8,13 @@ categories:
 guest_post: false
 products:
   - product_name: Nail Swatch Sticks – Color Swatches with Numbering Stickers and 3 Metal Rings.
-    affiliate_link: https://a.co/d/0fwZluTc?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/I/81y+rjHS1lL._SL1500_.jpg
   - product_name: Velvet throw pillow covers set.
-    affiliate_link: https://a.co/d/04VqrP51?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/I/81Bu0nsrbHL._AC_SL1500_.jpg
 mid_products:
   - product_name: 'Throw Blanket - 70" x 45" '
-    affiliate_link: https://a.co/d/0dQcUVFq?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/I/71RIgyqxUwL._AC_SL1500_.jpg
   - product_name: Framed abstract wall art set.
-    affiliate_link: https://a.co/d/0d6VCJdB?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/I/81ku0ohQz7L._AC_SL1500_.jpg
 ---
 A whole-home color palette does not mean painting every room the same color. The goal is simpler: when you move from the entryway to the living room, kitchen, hallway, and bedrooms, the colors should feel related rather than accidental.
