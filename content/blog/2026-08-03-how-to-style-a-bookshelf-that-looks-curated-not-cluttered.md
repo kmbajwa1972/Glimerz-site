@@ -34,8 +34,6 @@ A quick measurement list is enough:
 
   ![A wooden bookshelf styled with upright books, a small potted plant, an open book, and decorative objects. ](/images/bookshelf-01.jpg)
 
-
-
 ## 2. Start With the Books, Not the Accessories
 
  Remove everything and put the books back first. Group them according to how you naturally use them, while allowing the arrangement to vary visually.
@@ -53,15 +51,11 @@ If you like the appearance of pages facing outward, use it selectively. Turning 
 
 ## 3. Create a Visual Rhythm With Vertical and Horizontal Groups
 
-
-
 Rows of identical-height books can look rigid. On the other hand, random piles can look accidental. Mixing vertical and horizontal arrangements creates a middle ground. For example, on a 36-inch-wide shelf, you might place a 20-inch-wide group of standing books on one side, a 10-inch horizontal stack beside it, and leave the remaining space open for one object. The exact proportions are flexible; the important point is that the shelf has more than one visual level.
 
 Use the horizontal books as platforms when appropriate. A small vase or framed photograph can sit on a stack, but do not put delicate objects where they will fall whenever someone removes a book. 
 
 ## 4. Treat Each Shelf as a Small Composition
-
-
 
 Instead of trying to make the entire bookcase symmetrical, look at each shelf independently and then check the unit as a whole. A simple composition can contain three elements:
 
@@ -75,8 +69,6 @@ The goal is variation without randomness. If every shelf follows exactly the sam
 
 ![White built-in bookshelves displaying books and decorative objects beneath ornate ceiling moulding](/images/bookshelf-03.jpg)
 
-
-
 ## 5. Use Scale Before Color
 
  When a shelf feels wrong, people often reach for color first. Scale is usually a better place to start. Avoid putting several objects of nearly identical height together unless that repetition is intentional. Pair a taller object with shorter pieces, or place a small object on a stack of books to change its apparent height.
@@ -87,13 +79,9 @@ A useful test is to photograph the shelf from your normal viewing position. If o
 
 ## 6. Use the One-Third Rule as a Starting Point, Not a Law
 
-
-
 The idea of roughly two-thirds books and one-third decorative objects can be useful when you have no idea where to begin. It is not a requirement. A bookcase in a home office may need to be 90 percent books. A living-room display shelf may use more decorative objects. A children's bookshelf may need most of its capacity for books and toys.
 
 Think of the ratio as a diagnostic tool. If the shelves feel like a gift shop, you may have too many accessories. If they look like a tightly packed storage archive, you may need some visual breathing room. Adjust according to the room's function.
-
-
 
 ## 7. Build a Limited Material Palette
 
@@ -103,15 +91,11 @@ This is especially helpful when your books have many different colors. Rather th
 
 ## 8. Add Plants Where They Actually Fit
 
-
-
 A small trailing plant can soften the straight lines of a bookcase, but plant placement should be based on the plant's needs and the shelf's safety. A pothos, for example, can work on a shelf where its trailing stems have room to hang without interfering with books or walkways. A compact plant can sit on a lower shelf if it receives appropriate light, but do not place a plant where spilled water could damage books or wood.
 
 Check the plant's mature size before buying it. A plant that is six inches wide today may eventually need considerably more space. If the shelf is deep enough, use a waterproof saucer or suitable tray to protect the surface.
 
 ![Warmly illuminated dark wood bookshelves displaying rows of colorful hardback books, with some books stacked horizontally and others leaning](/images/bookshelf-04.jpg)
-
-
 
 ## 9. Leave Negative Space on Purpose
 
@@ -119,15 +103,11 @@ Check the plant's mature size before buying it. A plant that is six inches wide 
 
 A useful editing question is: **If I remove this object, does the shelf become better, worse, or simply emptier?** If removing it improves the arrangement, it probably was not contributing enough to justify its space. Do not confuse negative space with unused storage. If the bookcase is genuinely needed for books, prioritize the storage function and create breathing room where practical rather than sacrificing useful capacity for a styling rule.
 
-
-
 ## 10. Balance the Whole Bookcase Without Making It Perfectly Symmetrical
 
  Look at the bookcase from a few feet away. If all the heavy objects are on the left, the unit may feel visually tilted. You can correct this by placing another substantial group on the right without copying the exact arrangement.
 
 For example, a tall stack of books plus a ceramic object can balance a taller plant or sculpture on another shelf. Balance is about visual weight, not identical objects. If you prefer symmetry, it can work particularly well around a central television, fireplace, or architectural feature. But symmetry is not required for a curated result.
-
-
 
 ## 11. A Worked Example for a Six-Foot Bookcase
 
@@ -145,8 +125,6 @@ Finally, use the phone-camera test. Photograph the bookcase from the doorway and
 
 ![Modern black metal and wood bookshelf styled with colorful books, a wooden lion sculpture, a trailing green plant, and decorative objects](/images/bookshelf-05.jpg)
 
-
-
 ## 12. Style for Real Life, Not Just the Photograph
 
  A beautiful shelf that cannot be used comfortably is not successful design.
@@ -157,15 +135,11 @@ If the bookshelf holds paperwork, electronics, or cables, use baskets or closed 
 
 ## 13. Lighting Can Add Depth
 
-
-
 If the shelves sit in a dark corner, lighting can make the arrangement easier to see. Small LED shelf lights, rechargeable lights, or a nearby floor lamp can work depending on the bookcase design. Position lighting so it illuminates the shelves without creating harsh glare on framed photographs or television screens. Follow the manufacturer's installation instructions and keep electrical components away from water and anything that could overheat.
 
 Lighting should support the room rather than turn the bookcase into a stage set. A subtle glow is often enough. 
 
 ## Common Bookshelf Styling Mistakes
-
-
 
 **Filling every shelf equally.** Equal density can make a large bookcase look mechanically arranged. Vary the density while preserving useful storage.
 
@@ -180,8 +154,6 @@ Lighting should support the room rather than turn the bookcase into a stage set.
 **Prioritizing styling over access.** If you cannot remove a book without rearranging three objects, the display needs editing.
 
 **Overwatering shelf plants.** Protect wood and books from water and choose plants based on the actual light available.
-
-
 
 ## A 10-Minute Bookshelf Reset
 
@@ -199,8 +171,6 @@ Lighting should support the room rather than turn the bookcase into a stage set.
 10. Stop when it feels balanced; do not keep adding things simply because a shelf is still visible.
 
     ![Rustic wooden bookshelf built into a log cabin wall, displaying books beside a large mirror reflecting the timber interior and a small yellow toy van](/images/bookshelf-06.jpg)
-
-
 
 ## The Takeaway
 
