@@ -24,7 +24,7 @@
     message.textContent = "Submitting…";
     try {
       const res = await fetch(`${SUPABASE_URL}/rest/v1/newsletter_subscribers`, { method: "POST", headers: { "Content-Type": "application/json", apikey: SUPABASE_PUBLISHABLE_KEY, Prefer: "return=minimal" }, body: JSON.stringify({ email: email, source: "glimerz.com" }) });
-      if (res.ok) { message.style.color = "green"; message.textContent = "You're subscribed! Thanks for joining."; emailInput.value = ""; }
+      if (res.ok) { message.style.color = "green"; message.textContent = "You're subscribed! Thanks for joining."; emailInput.value = ""; if (typeof window.gtag === "function") { window.gtag("event", "generate_lead", { method: "newsletter" }); } }
       else if (res.status === 409) { message.style.color = "#a86b00"; message.textContent = "You're already subscribed!"; }
       else { const detail = await res.json().catch(() => ({})); console.error("Glimerz newsletter signup failed:", res.status, detail); message.style.color = "red"; message.textContent = res.status === 401 ? "Newsletter service configuration error. Please try again later." : "Something went wrong. Please try again."; }
     } catch (err) { message.style.color = "red"; message.textContent = "Network error. Please try again."; }
