@@ -167,4 +167,4 @@ If the answer to those questions is yes, the styling is doing its job: supportin
 
  A successful coffee and tea station is a small piece of kitchen planning. Start with the location, measure the available space, build around the equipment you genuinely use, and give every daily item a logical home. Use trays, shelves, racks, or a rolling cart according to the space you actually have—not according to a picture of an ideal kitchen.
 
-The most inviting station is usually the one that is easiest to use. Once the workflow is right, a few coordinated mugs, containers, or decorative touches are enough to turn an ordinary kitchen corner into a useful daily ritual. *Affiliate disclosure: Some product links in this article are affiliate links. If you purchase through them, Glimerz may earn a commission at no additional cost to you.*
+The most inviting station is usually the one that is easiest to use. Once the workflow is right, a few coordinated mugs, containers, or decorative touches are enough to turn an ordinary kitchen corner into a useful daily ritual.
