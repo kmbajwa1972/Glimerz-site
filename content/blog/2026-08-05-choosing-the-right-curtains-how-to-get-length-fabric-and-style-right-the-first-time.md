@@ -9,14 +9,12 @@ guest_post: false
 products:
   - product_name: sheer curtain panels.
     photo: https://m.media-amazon.com/images/I/71pUp0UX8pL._AC_SL1500_.jpg
-  - affiliate_link: 
-    product_name: linen/cotton-blend curtain panels for living room.
+  - 
     photo: https://m.media-amazon.com/images/I/81s2sbobabL._AC_SL1500_.jpg
 mid_products:
   - product_name: curtain rod set with finials, matte black or brass.
     photo: https://m.media-amazon.com/images/I/61iXk-yWo8L._AC_SL1500_.jpg
-  - affiliate_link: 
-    product_name: blackout curtain panels for bedroom.
+  - 
     photo: https://m.media-amazon.com/images/I/812kUwGK2qL._AC_SL1500_.jpg
 ---
 Curtains are not simply a finishing accessory. They control privacy, daylight, glare, warmth, and the visual relationship between a window and the rest of the room. That is why buying them by color alone often leads to disappointment. A panel can look beautiful online and still be the wrong length, too narrow for the window, too sheer for the room, or difficult to operate once installed.
