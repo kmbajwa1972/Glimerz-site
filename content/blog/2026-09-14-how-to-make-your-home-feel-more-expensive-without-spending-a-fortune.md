@@ -8,17 +8,13 @@ categories:
 guest_post: false
 products:
   - product_name: Umbra Prisma Picture Frame.
-    affiliate_link: https://link.amazon/A0hO0Xbwr?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/619vDsvASzL._AC_SL1500_.jpg
   - product_name: Mkono Macrame Plant Hanger Indoor 35 Inch Hanging Planter Basket
-    affiliate_link: https://link.amazon/B0aMyosHn?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61dWZkgeJ0L._AC_SL1412_.jpg
 mid_products:
   - product_name: Zafferano Pina Rechargeable Table Lamp.
-    affiliate_link: https://a.co/d/07hSZWWv?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61N+Cn7-R2L._AC_SL1500_.jpg
   - product_name: Bedsure Comforter Set.
-    affiliate_link: https://link.amazon/B0bq71tN0?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81uilbZvOeL._AC_SL1500_.jpg
 ai_promo: ""
 
