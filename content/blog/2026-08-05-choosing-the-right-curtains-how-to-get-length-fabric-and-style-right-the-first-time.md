@@ -2,7 +2,8 @@
 title: "How to Choose Curtains: Length, Fabric, Width and Style"
 date: 2026-08-05T10:07:00.000-07:00
 description: "A practical curtain buying guide covering window measurements, panel width, curtain length, fabric and lining choices, hardware, and room-by-room decisions."
-image: /images/home-11.jpg
+image: /images/home-11.webp
+image_alt: "Bright bedroom with wooden window blinds, a softly lit bed and warm natural wood furnishings"
 categories:
   - Home Decor
 guest_post: false
