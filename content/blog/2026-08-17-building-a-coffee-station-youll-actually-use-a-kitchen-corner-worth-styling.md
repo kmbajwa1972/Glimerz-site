@@ -11,17 +11,13 @@ categories:
 guest_post: false
 products:
   - product_name: Lifeboost Light Roast Low Acid Ground Coffee, Certified Organic, 12oz.
-    affiliate_link: https://www.amazon.com/dp/B0899ZPSZ9?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.8EIZQ0D62PBV&linkCode=tr1&tag=hunterpro0e-20&linkId=amzn1.campaign.8EIZQ0D62PBV_1790189202612?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/6191nS-IExL._SL1500_.jpg
   - product_name: Airtight Glass Coffee Canister with Lid.
-    affiliate_link: https://amzn.to/3UCBXvU?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/I/61a5LMkmSWL._AC_SL1500_.jpg
 mid_products:
   - product_name: Lifeboost Medium Roast Low Acid Coffee Beans, Certified Organic, 12oz
-    affiliate_link: https://www.amazon.com/dp/B0899ZYXXN?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.8EIZQ0D62PBV&linkCode=tr1&tag=hunterpro0e-20&linkId=amzn1.campaign.8EIZQ0D62PBV_1790189147345?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61hQJ33mpXL._SL1500_.jpg
   - product_name: Small Wall-Mounted Floating Shelf (Set of 2).
-    affiliate_link: https://amzn.to/4hF9cIM?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/I/817IxQRVMTL._AC_SL1500_.jpg
 ai_promo: ""
 ---
@@ -71,7 +67,7 @@ A small cart can hold the coffee equipment and supplies while giving you the fle
 
 The coffee itself deserves as much attention as the shelf, tray, or machine. One reason a home coffee station becomes more enjoyable is that everything needed for the morning cup is in one place, including coffee that matches your personal taste.
 
-For a lighter profile, **[Lifeboost Light Roast Low Acid Ground Coffee](https://link.amazon/B02ILJZBD?tag=hunterpro0e-20)** is one option to consider. The brand describes it as certified organic, single-origin, low-acid coffee and currently lists the 12-ounce bag. For a bolder coffee routine, **[Lifeboost Dark Roast Low Acid Coffee Beans](https://link.amazon/B0987rnSM?tag=hunterpro0e-20)** provide a whole-bean option, with the 12-ounce bag.
+For a lighter profile, **Lifeboost Light Roast Low Acid Ground Coffee** is one option to consider. The brand describes it as certified organic, single-origin, low-acid coffee and currently lists the 12-ounce bag. For a bolder coffee routine, **Lifeboost Dark Roast Low Acid Coffee Beans** provide a whole-bean option, with the 12-ounce bag.
 
 If you want a middle ground between a regular coffee routine and reduced caffeine, Lifeboost Half Caff Medium Roast Low Acid Coffee Beans are another option, giving households another choice without requiring a large collection of different coffees.
 
