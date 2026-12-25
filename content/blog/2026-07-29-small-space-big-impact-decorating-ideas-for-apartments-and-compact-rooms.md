@@ -8,17 +8,13 @@ categories:
 guest_post: false
 products:
   - product_name: large or leaning floor mirror.
-    affiliate_link: https://amzn.to/4fBuCUk?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/I/81R2S81phoL._AC_SL1500_.jpg
   - product_name: storage ottoman (multi-functional furniture).
-    affiliate_link: https://amzn.to/4beHyhK?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/I/810mT03Bl1L._AC_SL1500_.jpg
 mid_products:
   - product_name: wall-mounted floating desk or drop-leaf table (space-saving furniture).
-    affiliate_link: https://amzn.to/4vZJ26X?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/I/712Q+M70tFL._AC_SL1500_.jpg
   - product_name: tension curtain rod + sheer curtains (ceiling-height hanging for perceived height).
-    affiliate_link: https://amzn.to/4w2Vpz7?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/I/61dQdo3f6cL._AC_SL1000_.jpg
 ---
 Small Space, Big Impact: Decorating Ideas for Apartments and Compact Rooms A small room becomes difficult to decorate when every piece is chosen independently. A sofa is bought because it fits the wall, a desk is squeezed beside it, a storage cabinet fills the remaining corner, and suddenly there is barely enough space to walk. The problem is often not the amount of furniture. It is the relationship between furniture, circulation, storage, light, and the activities the room needs to support.
