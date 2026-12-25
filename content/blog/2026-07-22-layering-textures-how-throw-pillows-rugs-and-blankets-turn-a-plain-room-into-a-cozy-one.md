@@ -9,17 +9,13 @@ categories:
 guest_post: false
 products:
   - product_name: Chunky knit throw blanket.
-    affiliate_link: https://a.co/d/0gSbAY4A?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/I/81aBdJgk78L._AC_SL1500_.jpg
   - product_name: Boucle textured throw pillow covers (set of 2)
-    affiliate_link: https://a.co/d/0f4tKM6O?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/I/81s+rmjtXHL._AC_SL1500_.jpg
 mid_products:
   - product_name: Jute or sisal woven area rug.
-    affiliate_link: https://a.co/d/0aQhGLjS?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/I/91LvTaz+PoL._AC_SL1500_.jpg
   - product_name: Linen-look textured curtain panels.
-    affiliate_link: https://a.co/d/0cZyCGWe?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/I/71vhA-t8PDL._AC_SL1500_.jpg
 ---
 A room can have a good paint color, attractive furniture, and carefully chosen accessories and still feel strangely flat. Often the missing ingredient is not another color. It is variation in texture.
