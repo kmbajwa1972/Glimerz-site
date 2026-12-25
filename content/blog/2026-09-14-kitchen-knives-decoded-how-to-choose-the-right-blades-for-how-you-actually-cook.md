@@ -9,17 +9,13 @@ categories:
 guest_post: false
 products:
   - product_name: Victorinox Fibrox Pro 8-Inch Chef’s Knife.
-    affiliate_link: https://link.amazon/B059yDZek?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71lMciG3s7L._AC_SL1500_.jpg
   - product_name: WÜSTHOF Classic Wild Blueberry 3.5" Paring Knife.
-    affiliate_link: https://link.amazon/B0gfacbqe?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51AHTKvTvBL._AC_SL1500_.jpg
 mid_products:
   - product_name: Victorinox Fibrox Pro Boning Knife.
-    affiliate_link: https://a.co/d/02Iqbd3S?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61LuCHx11iL._AC_SL1500_.jpg
   - product_name: Mercer Culinary Millennia 10-Inch Wide Wavy Edge Bread Knife.
-    affiliate_link: https://link.amazon/B0aCDpfrI?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51PaxZP8-xL._AC_SL1500_.jpg
 ai_promo: ""
 ---
