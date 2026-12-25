@@ -8,17 +8,13 @@ categories:
 guest_post: false
 products:
   - product_name: Slim Entryway Console Table with Storage Shelf.
-    affiliate_link: https://amzn.to/3TYcnS0?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/I/81-ZVrSdlZL._AC_SL1500_.jpg
   - product_name: Wall-Mounted Coat Rack with 5 Hooks.
-    affiliate_link: https://amzn.to/4wAzPCp?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/I/71jrApzcDML._AC_SL1500_.jpg
 mid_products:
   - product_name: Washable Low-Pile Entry Rug.
-    affiliate_link: https://amzn.to/4qqh435?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/I/81bxmmyQQgL._AC_SL1500_.jpg
   - product_name: Round Wall Mirror with Wood Frame.
-    affiliate_link: https://amzn.to/4zf187I?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/I/610p8BJwOlL._AC_SL1500_.jpg
 ai_promo: ""
 ---
@@ -209,5 +205,3 @@ A well-designed entryway does not need a large budget or a long list of accessor
 Measure first, test furniture footprints with tape, protect the door swing, and decide where shoes, coats, bags, keys, and mail will go before choosing decorative pieces. Once those decisions are made, a console, mirror, rug, plant, or small artwork can add personality without turning the entrance into another clutter zone.
 
 The best entryway is not the one that looks untouched. It is the one that makes coming home, leaving the house, and resetting the space at the end of the day a little easier.
-
-**Affiliate disclosure:** This article contains affiliate links. If you purchase through one of these links, Glimerz may earn a commission at no additional cost to you. Product suggestions are included because they relate to the entryway decisions discussed above and do not determine our editorial recommendations.
