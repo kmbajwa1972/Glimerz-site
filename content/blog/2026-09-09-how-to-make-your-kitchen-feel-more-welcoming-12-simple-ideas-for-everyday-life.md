@@ -8,18 +8,14 @@ categories:
   - Kitchen Accessories
 products:
   - product_name: TempPro TempSwift 1 Sec Instant Read Meat Thermometer Digital.
-    affiliate_link: https://amzn.to/4yt3cb9?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T1/images/I/71GAhr0v1hL._AC_SL1500_.jpg
   - product_name: Fullstar Pro Original Vegetable Chopper & Spiralizer, All-in-1
       Kitchen Tool.
-    affiliate_link: https://amzn.to/4gYU6M0?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T1/images/I/81GZZyozv-L._AC_SL1500_.jpg
 mid_products:
   - product_name: OXO Good Grips Salad Spinner.
-    affiliate_link: https://amzn.to/4xHlQfn?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T1/images/I/81llIkiRB8L._AC_SL1500_.jpg
   - product_name: Classic Multifunction Can Opener and Bottle Opener.
-    affiliate_link: https://amzn.to/4d3DpxS?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T1/images/I/61kEQJklz1L._AC_SL1500_.jpg
 ai_promo: ""
 ---
