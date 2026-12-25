@@ -7,12 +7,12 @@ categories:
   - Home Decor
 guest_post: false
 products:
-  - affiliate_link: https://a.co/d/051sSPjc?tag=hunterpro0e-20
+  - affiliate_link: 
     photo: https://m.media-amazon.com/images/I/61fceMlXlPL._AC_SX522_.jpg
     product_name: 4-Pack Dimmable LED Under Cabinet Lights, 3 Color Temperatures
 keywords: home decor updates, home decor ideas, interior design tips, room makeover, layered lighting, area rug
 mid_products:
-  - affiliate_link: https://a.co/d/0hJVAH2E?tag=hunterpro0e-20
+  - affiliate_link: 
     photo: https://m.media-amazon.com/images/I/81YztU89iLL._AC_SL1500_.jpg
     product_name: 5x7 Washable Area Rug for Living Room
 ai_promo: room
@@ -139,5 +139,3 @@ Start with lighting. Check the rug and furniture relationship. Give important wa
 The result should not look perfectly matched or staged. A successful room still has personality and signs of everyday life. It simply feels as though the major decisions belong together.
 
 And before buying another decorative item, remember the simplest finishing update of all: sometimes the room needs **less**, not more.
-
-*Disclaimer: Glimerz is a participant in the Amazon Services LLC Associates Program, an affiliate advertising program designed for sites to earn advertising fees by advertising and linking to Amazon.com. When you click certain product links in this post and make a qualifying purchase, we may earn a small commission at no additional cost to you. We only recommend products we believe add genuine value to our readers.*
