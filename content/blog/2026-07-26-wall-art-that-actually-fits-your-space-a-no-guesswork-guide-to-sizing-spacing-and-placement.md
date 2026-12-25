@@ -9,8 +9,7 @@ categories:
   - Home Decor
 guest_post: false
 products:
-  - affiliate_link: 
-    product_name: Gallery wall frame set (multi-size, matching finish).
+  - 
     photo: https://m.media-amazon.com/images/I/71yFXafScUL._AC_SL1500_.jpg
   - product_name: Adjustable picture light / wall-mounted art light.
     photo: https://m.media-amazon.com/images/I/61EZoGvR9XL._AC_SL1500_.jpg
