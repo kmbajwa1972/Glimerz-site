@@ -8,17 +8,13 @@ categories:
 guest_post: false
 products:
   - product_name: Table lamp with metal base, brushed gold or nickel.
-    affiliate_link: https://amzn.to/4xuNDPt?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/I/71v-nhcjeBL._AC_SL1500_.jpg
   - product_name: Wall mirror with metal frame.
-    affiliate_link: https://amzn.to/4fRdSII?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/I/71W84cbUvmL._AC_SL1500_.jpg
 mid_products:
   - product_name: Cabinet hardware set, matte black or brass.
-    affiliate_link: https://amzn.to/4g6cSAP?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/I/61CNRSk+dCL._AC_SL1500_.jpg
   - product_name: Pendant light fixture, mixed-metal or contrasting finish.
-    affiliate_link: https://amzn.to/45dc4oP?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/I/51x4gtDW4pL._AC_SL1500_.jpg
 ---
 Mixing metal finishes can make a room feel more collected, but only when the finishes have a clear relationship. The goal is not to make every metal identical, and it is not to collect as many finishes as possible. The goal is to decide which finishes should repeat, which should contrast, and where each one belongs.
@@ -177,5 +173,3 @@ If you cannot answer questions four and five, the purchase probably needs more t
 Successful mixed-metal decorating is less about following a perfect formula and more about creating relationships that are easy to read. Start with the finishes that are already fixed, choose a dominant metal, introduce contrast deliberately, and repeat each important finish enough that it feels connected to the room.
 
 Two metals are often enough. Three can work when each has a clear role. The strongest result usually comes from deciding where a finish belongs before you buy it, rather than trying to make unrelated pieces cooperate afterward.
-
-**Affiliate disclosure:** This article contains affiliate links. If you purchase through one of these links, Glimerz may earn a commission at no additional cost to you. Product suggestions are included because they relate to the decorating decisions discussed above and do not determine our editorial recommendations.
