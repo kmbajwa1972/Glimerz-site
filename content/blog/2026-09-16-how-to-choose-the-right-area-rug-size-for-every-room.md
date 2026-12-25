@@ -145,5 +145,3 @@ A rug doesn't need to dominate a room to make an impression. Sometimes the right
 And if you're decorating more than one room, choosing different sizes from the same collection can be an easy way to create a consistent look without making every room identical.
 
 **The right rug isn't just something you put on the floor. It's one of those small decorating decisions that can make the whole room feel more settled.**
-
-***\*Disclosure:** This article contains affiliate links. If you purchase through links in this article, Glimerz may earn a commission at no additional cost to you.**
