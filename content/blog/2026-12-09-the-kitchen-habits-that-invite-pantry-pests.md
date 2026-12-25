@@ -102,7 +102,6 @@ Keeping pantry pests away does not require expensive organizers or complicated c
 
 A pantry kept this way is a less inviting place for pests. More importantly, it makes it easier to notice a problem early, protect your food and keep your kitchen organized.
 
-
 ## Source
 
 University of Minnesota Extension. “[Pantry pests: Insects found in stored food](https://extension.umn.edu/garden-and-home/home-maintenance/household-insects/pantry-pests-insects-found-stored-food).” Guidance on identifying, preventing and controlling pantry pests.
