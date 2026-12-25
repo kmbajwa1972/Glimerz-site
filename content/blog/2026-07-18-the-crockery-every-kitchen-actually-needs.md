@@ -13,6 +13,7 @@ products:
     photo: https://m.media-amazon.com/images/I/71e6OoTcfUL._AC_SL1500_.jpg
 mid_products:
   - 
+    product_name: Large serving platter.
     photo: https://m.media-amazon.com/images/I/71lJ0y8-mUL._AC_SL1500_.jpg
   - product_name: Airtight glass storage jar set.
     photo: https://m.media-amazon.com/images/I/81f8k7csx+L._AC_SL1500_.jpg
