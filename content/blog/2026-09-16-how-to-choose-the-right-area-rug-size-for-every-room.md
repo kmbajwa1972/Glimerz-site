@@ -5,24 +5,19 @@ description: Choosing the right area rug size can completely change how a room
   feels. Learn how to choose rug sizes for living rooms, bedrooms, dining areas,
   entryways, and kitchens with practical decorating tips and PureCozy ideas.
 image: /images/home-24.png
-hero_link: https://www.amazon.com/dp/B0GWMM2LG3?th=1&tag=hunterpro0e-20
 categories:
   - Home Decor
 guest_post: false
 products:
   - product_name: 5x7 Beige Area Rug for Living Room Vintage Distressed.
-    affiliate_link: https://a.co/d/0bzdIa0a?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/91W41WsSTvL._AC_SL1500_.jpg
   - product_name: 6x9 Beige Area Rug for Living Room Vintage Distressed.
-    affiliate_link: https://a.co/d/04ZWZr5A?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/91uhIpkYkoL._AC_SL1500_.jpg
 mid_products:
   - product_name: 2x3 Beige Entryway Area Rug Vintage Distressed.
-    affiliate_link: https://a.co/d/04DJKard?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/91p2SqBvA6L._AC_SL1500_.jpg
   - photo: https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/91QR7B-7AmL._AC_SL1500_.jpg
     product_name: 4x6 Beige Washable Area Rug for Office Vintage Distressed.
-    affiliate_link: https://a.co/d/0bsFkAtE?tag=hunterpro0e-20
 ai_promo: ""
 ---
 A room can have beautiful furniture, good lighting, and carefully chosen accessories, yet still feel slightly unfinished. Very often, the missing piece is an area rug.
