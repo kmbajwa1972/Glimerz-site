@@ -8,16 +8,14 @@ categories:
 guest_post: false
 products:
   - product_name: sheer curtain panels.
-    affiliate_link: https://amzn.to/4hPDOHh?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/I/71pUp0UX8pL._AC_SL1500_.jpg
-  - affiliate_link: https://amzn.to/4wAdXYy?tag=hunterpro0e-20
+  - affiliate_link: 
     product_name: linen/cotton-blend curtain panels for living room.
     photo: https://m.media-amazon.com/images/I/81s2sbobabL._AC_SL1500_.jpg
 mid_products:
   - product_name: curtain rod set with finials, matte black or brass.
-    affiliate_link: https://amzn.to/4fFG42x?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/I/61iXk-yWo8L._AC_SL1500_.jpg
-  - affiliate_link: https://amzn.to/4pYpqOY?tag=hunterpro0e-20
+  - affiliate_link: 
     product_name: blackout curtain panels for bedroom.
     photo: https://m.media-amazon.com/images/I/812kUwGK2qL._AC_SL1500_.jpg
 ---
@@ -171,5 +169,3 @@ Take this list with you when comparing products. It makes the decision much less
 The best curtain choice is the one that fits the window, performs the job you actually need, and belongs visually in the room. Start with measurements, decide how much light and privacy you need, calculate a sensible amount of fabric, and only then choose color and style.
 
 Curtains do not need to be expensive to look intentional. What matters most is that the length, width, hardware, fabric, and room function have been considered together. That small amount of planning is usually more valuable than buying the most luxurious-looking panel on the shelf.
-
-**Affiliate disclosure:** This article contains affiliate links. If you purchase through one of these links, Glimerz may earn a commission at no additional cost to you. Product suggestions are included because they relate to the curtain-planning decisions discussed above; they do not determine our editorial recommendations.
