@@ -24,9 +24,9 @@ You may read, share, and link to Glimerz content for personal, non-commercial pu
 
 Product images, trademarks, and other materials belonging to retailers, manufacturers, contributors, or other third parties remain the property of their respective owners and are subject to their terms and rights.
 
-## 3. Product Information, Affiliate Links, and Third-Party Websites
+## 3. Product References and Third-Party Websites
 
-Glimerz may include product recommendations and links to retailers, marketplaces, and other third-party websites. Some links are affiliate links, which may earn Glimerz a commission on qualifying purchases at no additional cost to you. See our [Affiliate Disclosure](/affiliate-disclosure/) for details.
+Glimerz may include product names, images, descriptions, and examples to illustrate ideas discussed in our articles. These product references are provided for informational purposes and are not purchase links. Product prices, availability, specifications, and retailer policies may change. Please verify details independently before making a purchase.
 
 Product prices, availability, specifications, and retailer policies may change. We make reasonable efforts to provide useful information but cannot guarantee that third-party information is complete, current, or accurate. Please verify details with the retailer before purchasing.
 
