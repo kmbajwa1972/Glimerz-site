@@ -10,18 +10,14 @@ categories:
 products:
   - product_name: Black Chandelier, 6-Light Farmhouse Chandelier for Dining Room
       Lighting Fixtures.
-    affiliate_link: https://link.amazon/B01bckfKn?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/I/61ajSzgH-WL._AC_SL1500_.jpg
   - product_name: Black Farmhouse Kitchen Island Lighting, Modern Industrial
       Chandelier, 5-Light.
-    affiliate_link: https://link.amazon/B06YhxVZQ?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/I/81PTbxxkmdL._AC_SL1500_.jpg
 mid_products:
   - product_name: Battery Operated Wall Sconce Set of 2,Gold Rechargeable Wall Lights.
-    affiliate_link: https://link.amazon/B0i2Ylqjd?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/I/61Dtaa5M08L._AC_SL1500_.jpg
   - product_name: Candelabra LED Bulbs, E12 60W Equivalent Dimmable for Chandelier Light.
-    affiliate_link: https://link.amazon/B064MAHLd?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/I/71gRqyO16cL._AC_SL1500_.jpg
 ---
  **How to Light a Room Beyond the Ceiling Fixture**
