@@ -237,13 +237,13 @@
   function addProductCard(product) {
     const a = document.createElement("a");
     a.className = "glimerz-product-card";
-    a.href = product.affiliate_link || product.source_post_url || "#";
+    a.href = product.source_post_url || "#";
     a.target = "_blank";
-    a.rel = "noopener sponsored";
+    a.rel = "noopener noreferrer";
     a.innerHTML = `
       ${product.photo ? `<img src="${escapeAttr(product.photo)}" alt="" loading="lazy" />` : ""}
       <div class="name">${escapeHtml(product.product_name)}</div>
-      <div class="cta">View on Amazon →</div>
+      <div class="cta">Read related guide →</div>
     `;
     messagesEl.appendChild(a);
     messagesEl.scrollTop = messagesEl.scrollHeight;
