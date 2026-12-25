@@ -63,7 +63,6 @@ collections:
         required: false
         fields:
           - {label: "Product Name", name: "product_name", widget: "string"}
-          - {label: "Amazon Affiliate Link", name: "affiliate_link", widget: "string", hint: "Full Amazon product/affiliate URL"}
           - {label: "Product Photo", name: "photo", widget: "image", required: false}
           - {label: "Video Link (YouTube or Vimeo URL)", name: "video_url", widget: "string", required: false, hint: "Paste a YouTube or Vimeo link. Leave blank if uploading a video file below."}
           - label: "Or Upload Video File"
