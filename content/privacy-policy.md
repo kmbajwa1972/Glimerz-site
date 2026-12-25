@@ -3,7 +3,7 @@ title: "Privacy Policy"
 layout: "static"
 description: "How Glimerz collects, uses, and protects your information."
 ---
-_Last updated: August 2026_
+_Last updated: December 25, 2026_
 
 This Privacy Policy explains how Glimerz ("we," "us," or "our") collects, uses, and protects information when you visit glimerz.com (the "Site") or use our social media publishing integration ("the App").
 
@@ -31,7 +31,7 @@ Newsletter subscriptions are processed through our third-party database service,
 
 ## Third-Party Links
 
-Our Site may contain links to third-party websites. We are not responsible for the privacy practices or content of those third-party sites. We encourage you to review their privacy policies separately. We encourage you to review their privacy policies separately.
+Our Site may contain links to third-party websites. We are not responsible for the privacy practices or content of those third-party sites. We encourage you to review their privacy policies separately.
 
 ## Social Media Account Connections (Facebook, Instagram, Pinterest, Youtube)
 
