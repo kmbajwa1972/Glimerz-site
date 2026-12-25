@@ -110,8 +110,6 @@ Once you have chosen the materials, consider the frame’s surface colour, sheen
 | Matte black       | Can echo black window frames, table legs or door handles, with a clear contrast against pale walls and wooden tables. Slender arms generally look lighter.     |
 | Chrome            | Can work with glass tables, cool neutrals or silver-toned hardware. Its reflective surface picks up surrounding colours, so consider how it looks in the room. |
 
-
-
 ![Comparison of brass-tone, matte black and chrome chandelier finishes](/images/picture4.png)
 
 To mix metals, let one finish echo the existing hardware and use another as an accent; every metal surface does not have to match. Look at a physical sample in daylight and under your evening dining lights, comparing its tone, reflectivity and brushing pattern. Warm light may make the metal look different from product photographs, and glossy surfaces reflect nearby wall and furniture colours. Confirm the sample reference, protective coating and cleaning instructions before ordering so the expected result is clearly defined.
