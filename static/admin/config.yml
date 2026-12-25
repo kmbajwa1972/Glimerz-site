@@ -81,7 +81,6 @@ collections:
         hint: "These appear as smaller product blocks spaced evenly through the middle of the post. Add up to 3-4. No code needed — they're placed automatically."
         fields:
           - {label: "Product Name", name: "product_name", widget: "string"}
-          - {label: "Amazon Affiliate Link", name: "affiliate_link", widget: "string", hint: "Full Amazon product/affiliate URL"}
           - {label: "Product Photo", name: "photo", widget: "image", required: false}
       - label: "AI Redesign Promo (optional)"
         name: "ai_promo"
