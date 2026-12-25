@@ -8,17 +8,13 @@ categories:
 guest_post: false
 products:
   - product_name: Modern LED flush-mount ceiling light.
-    affiliate_link: https://a.co/d/06ik7mOQ?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/I/7151ELM-JiL._AC_SL1500_.jpg
   - product_name: LED strip light for above cabinets.
-    affiliate_link: https://a.co/d/07j0OrjJ?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/I/71n8zYUI7uL._AC_SL1500_.jpg
 mid_products:
   - product_name: Pendant lights, set of 2–3
-    affiliate_link: https://a.co/d/08vz8ST4?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/I/61E+XnCEaTL._AC_SL1100_.jpg
   - product_name: Smart LED bulbs multi-pack.
-    affiliate_link: https://a.co/d/00F8sqIE?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/I/610pDnVRosL._AC_SL1500_.jpg
 ---
 A kitchen can have attractive cabinets, a good countertop, and expensive-looking hardware and still feel uncomfortable after sunset. The usual problem is not that the room needs one extremely bright fixture. It is that one light source is being asked to illuminate the whole room, the work surfaces, and the evening atmosphere at the same time.
@@ -150,5 +146,3 @@ Before buying anything, confirm:
 - [ ] Accent lighting is being used for atmosphere rather than as a replacement for task lighting.
 
 The most effective kitchen lighting is not necessarily the brightest kitchen lighting. It is the system that puts useful light where your hands work, enough ambient light where you move, and softer illumination where you relax. Start with the problem you can see, measure before buying, and build the layers one at a time.
-
-*Disclaimer: Glimerz is a participant in the Amazon Services LLC Associates Program, an affiliate advertising program designed to provide a means for sites to earn advertising fees by advertising and linking to Amazon.com. When you click certain product links in this post and make a qualifying purchase, we may earn a small commission at no additional cost to you. We only recommend products we believe add genuine value to our readers.*
