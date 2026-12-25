@@ -7,18 +7,16 @@ categories:
   - Home Decor
 guest_post: false
 products:
-  - affiliate_link: https://a.co/d/00Yv02Rz?tag=hunterpro0e-20
+  - affiliate_link: 
     product_name: Decorative pieces for living room.
     photo: https://m.media-amazon.com/images/I/81xlIuXFUKL._AC_SL1500_.jpg
   - product_name: Furniture pads for hardwood floors.
-    affiliate_link: https://a.co/d/0a3belcC?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/I/81j4UGv6sWL._AC_SL1500_.jpg
 mid_products:
-  - affiliate_link: https://a.co/d/0bPwvol8?tag=hunterpro0e-20
+  - affiliate_link: 
     product_name: Woven baskets for storage.
     photo: https://m.media-amazon.com/images/I/81J1cB-90WL._SL1500_.jpg
   - product_name: Indoor plants live houseplants.
-    affiliate_link: https://amzn.to/45TF70G?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/I/61KxOrFWjHL._AC_SL1500_.jpg
 ---
 A whole-home decorating project becomes much easier when you stop treating every room as a separate shopping assignment. Instead of buying attractive pieces one by one and hoping they eventually work together, build a simple system: define the look, identify what is staying, establish a repeatable color palette, solve furniture layout and lighting, then add texture and personality.
@@ -214,5 +212,3 @@ Work room by room, but make decisions with the whole home in mind. That approach
 - [Budget-Friendly Home Decor Renovation Tips](/blog/2026-07-11-home-decor-renovation-tips/)
 - [How to Renovate a Newly Built House](/blog/2026-07-15-how-to-renovate-a-newly-built-house-a-practical-guide/)
 - [Make a Rental Apartment Feel Like Home Without Losing Your Deposit](/blog/2026-07-16-how-to-make-a-rental-apartment-feel-like-home-without-losing-your-deposit/)
-
-**Affiliate disclosure:** This article contains affiliate links. If you purchase through one of these links, Glimerz may earn a commission at no additional cost to you. Product suggestions are included because they relate to the decorating decisions discussed above and do not determine our editorial recommendations.
