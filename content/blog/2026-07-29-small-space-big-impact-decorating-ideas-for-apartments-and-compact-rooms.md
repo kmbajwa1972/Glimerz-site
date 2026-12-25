@@ -2,7 +2,8 @@
 title: "Small Space, Big Impact: Decorating Ideas for Apartments and Compact Rooms."
 date: 2026-07-29T13:11:00.000-07:00
 description: "Small-space decorating ideas that use measurements, furniture scale, storage, lighting, mirrors, and flexible zones to make apartments and compact rooms work better without feeling crowded."
-image: /images/home-10.jpg
+image: /images/home-11.jpg
+image_alt: "Compact living room with a grey sofa, coffee table and practical space-saving decor"
 categories:
   - Home Decor
 guest_post: false
