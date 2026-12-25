@@ -6,6 +6,7 @@ description: Compare popular sofa upholstery fabrics, understand durability and
   maintenance, and choose a material that suits your home, daily routine and
   personal style.
 image: /images/fabric-01.webp
+image_alt: "Cream upholstered sofa with a matching cushion and softly draped fabric"
 categories:
   - Home Decor
 guest_post: false
@@ -26,7 +27,7 @@ If the sofa is used for several hours each day, look for upholstery that feels c
 
 Also consider the climate and the way the room is ventilated. A fabric that feels pleasant in a cool showroom may feel different in a warm room. If possible, sit on the sofa and touch a large sample of the upholstery rather than judging it from a small colour swatch.
 
-![](/images/fabric-02.webp)
+![Close-up of purple upholstery fabric showing its woven texture and soft folds](/images/fabric-02.webp)
 
 ## Understand the Main Sofa Fabric Options
 
@@ -62,7 +63,7 @@ Polyester is widely used in upholstery because it can be durable, colourfast and
 
 These materials can be practical choices for everyday family use, but quality differs between products. Some may attract lint or show marks, and not every polyester fabric is stain-proof. Look for clear information about cleaning, abrasion resistance and the fabric's performance rather than treating the fibre name as a guarantee.
 
-![](/images/fabric-03.webp)
+![Beige sectional sofa with textured upholstery in a bright minimalist living room](/images/fabric-03.webp)
 
 ### Performance Fabrics and Blends
 
@@ -94,7 +95,7 @@ Ask whether the upholstery has a protective treatment and what that treatment do
 
 For homes with pets, consider how easily hair can be removed and whether claws might catch in the weave. A smooth, closely woven surface is often easier to maintain than a highly textured one. Keep a fabric sample at home for a few days if the retailer allows it. You can see how it looks in your room and whether its texture feels suitable for your routine.
 
-![](/images/fabric-04.webp)
+![Deep teal velvet sofa displaying the rich colour and soft pile of velvet upholstery](/images/fabric-04.webp)
 
 ## Test the Fabric Before You Buy
 
@@ -126,7 +127,7 @@ It is also easy to overlook the sofa's position in the room. Direct sunlight can
 
 Finally, do not ignore the manufacturer's care instructions. A fabric that needs specialist cleaning may be perfectly suitable for a formal room, but it may become frustrating if the sofa is used heavily every day.
 
-![](/images/fabric-05.webp)
+![Close-up of green upholstery fabric showing its fine woven texture](/images/fabric-05.webp)
 
 ## Choose for Your Home, Not Just the Showroom
 
