@@ -25,17 +25,14 @@
 <section class="post-wrap"><div class="section-head"><div><div class="eyebrow">From the journal</div><h2>Fresh ideas for real homes.</h2></div><a class="btn btn-light" href="/discover/">View all posts</a></div><div class="posts">{{ $posts := where .Site.RegularPages "Section" "blog" }}{{ range first 3 (sort $posts "Date" "desc") }}<article class="post"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2, 2006" }}</time><h3>{{ .Title }}</h3><p>{{ .Description | default (.Summary | plainify) | truncate 150 }}</p><a href="{{ .RelPermalink }}">Read the guide →</a></article>{{ end }}</div></section>
 <section class="closing"><div class="eyebrow">Welcome to Glimerz</div><h2>Beautiful spaces start with one good idea.</h2><p>Browse the latest inspiration, discover practical guides, or bring your next room idea into the Glimerz AI app.</p><div class="actions"><a class="btn btn-light" href="/discover/">Explore Glimerz</a><a class="btn btn-light" href="https://app.glimerz.com?utm_source=homepage_footer">Try AI</a></div></section>
 </main>
-<div class="glimerz-float-video" id="glimerzFloatVideo" aria-label="Glimerz inspiration video"><video autoplay muted playsinline preload="auto" poster="/images/home-03.jpg"><source src="/videos/glimerz-inspiration-30s.mp4" type="video/mp4">Your browser does not support the video.</video><span class="video-label">Glimerz Inspiration</span><button class="video-close" type="button" aria-label="Close inspiration video">×</button></div>
+<div class="glimerz-float-video" id="glimerzFloatVideo" aria-label="Glimerz inspiration video"><video muted playsinline preload="none" controls poster="/images/home-03.jpg"><source src="/videos/glimerz-inspiration-30s.mp4" type="video/mp4">Your browser does not support the video.</video><span class="video-label">Glimerz Inspiration</span><button class="video-close" type="button" aria-label="Close inspiration video">×</button></div>
 <script>
 (function(){
   const box=document.getElementById('glimerzFloatVideo');
   const video=box&&box.querySelector('video');
-  if(!box||!video)return;
-  const dismiss=()=>{box.remove();};
-  box.addEventListener('click',function(e){e.preventDefault();dismiss();});
-  document.addEventListener('click',function(e){if(!box.contains(e.target))dismiss();},{once:true});
-  video.addEventListener('ended',dismiss);
-  video.play().catch(function(){});
+  const close=box&&box.querySelector('.video-close');
+  if(!box||!video||!close)return;
+  close.addEventListener('click',function(e){e.stopPropagation();video.pause();box.remove();});
 })();
 </script>
 {{ partial "footer.html" . }}
