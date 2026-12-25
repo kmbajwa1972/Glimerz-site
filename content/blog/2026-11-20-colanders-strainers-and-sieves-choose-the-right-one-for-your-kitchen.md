@@ -132,8 +132,6 @@ Continue exploring practical kitchen tools and everyday cooking equipment:
 
 If you are comparing options, these product searches can help you find suitable styles and sizes:
 
-* [Stainless Steel Colanders](https://www.amazon.com/s?k=stainless+steel+colander&tag=hunterpro0e-20)
-* [Fine-Mesh Kitchen Strainers](https://www.amazon.com/s?k=fine+mesh+kitchen+strainer&tag=hunterpro0e-20)
-* [Fine-Mesh Flour Sieves](https://www.amazon.com/s?k=fine+mesh+flour+sieve&tag=hunterpro0e-20)
-
-*Affiliate links: Glimerz may earn a commission from qualifying purchases, at no extra cost to you. Product availability and prices are set by the retailer and may change.*
+* Stainless Steel Colanders
+* Fine-Mesh Kitchen Strainers
+* Fine-Mesh Flour Sieves
