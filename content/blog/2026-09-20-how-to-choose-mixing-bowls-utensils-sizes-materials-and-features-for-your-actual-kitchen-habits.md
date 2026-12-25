@@ -8,8 +8,7 @@ categories:
   - Kitchen Accessories
 guest_post: false
 products:
-  - affiliate_link: 
-    product_name: Silicone Spatula Tongs and Basting Brush Set, 3-Piece 11.4 Inch Grey.
+  - 
     photo: https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71zoNGs7exL._AC_SL1500_.jpg
   - product_name: Pyrex Essentials (3-Piece) Glass Mixing Bowls Set for Prepping and Baking.
     photo: https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61p1YWXVmML._AC_SL1500_.jpg
