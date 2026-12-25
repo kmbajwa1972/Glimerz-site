@@ -178,5 +178,3 @@ A good coffee station is a small piece of kitchen design, but it should be plann
 Then think about the coffee itself. Whether you prefer a lighter roast, a darker cup, or a half-caff option, choosing coffee that fits your routine can make the station feel more personal and useful. Lifeboost's Light Roast, Dark Roast, and Half Caff Medium Roast options give us three different directions to explore without turning the coffee corner into a crowded product display.
 
 Once the functional decisions are right, styling becomes easy. A tray, a useful container, a few accessible mugs, good coffee, and one or two personal details can turn an ordinary kitchen corner into a coffee station that looks intentional because it is genuinely useful.
-
-***\*Affiliate disclosure:** This article contains affiliate links. If you purchase through one of these links, Glimerz may earn a commission at no additional cost to you. Product suggestions are included because they relate to the coffee-station decisions discussed above. This article is part of an Amazon affiliate campaign and contains required affiliate disclosures.**
