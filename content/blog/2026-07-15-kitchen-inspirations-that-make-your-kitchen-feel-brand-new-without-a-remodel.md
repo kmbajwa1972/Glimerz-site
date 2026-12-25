@@ -11,17 +11,13 @@ guest_post: false
 author: ""
 products:
   - product_name: under-cabinet LED lights.
-    affiliate_link: https://a.co/d/0c9I6y8o?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/I/71XhHL7fNcL._AC_SL1500_.jpg
   - product_name: Kitchen Faucet with Pull Down Sprayer, Brushed Nickel Kitchen Sink Faucet.
-    affiliate_link: https://a.co/d/0fmswAz3?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/I/619I30n1biL._AC_SL1500_.jpg
 mid_products:
   - product_name: Peel and Stick Backsplash for Kitchen, 3\" x 6\" PVC Subway Tile.
-    affiliate_link: https://a.co/d/034vjFAg?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/I/71BPlVEhxFL._AC_SL1500_.jpg
   - product_name: ceramic utensil holder with wooden utensil set.
-    affiliate_link: https://a.co/d/0irxWUe1?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/I/71mL7mQSi4L._AC_SL1500_.jpg
 ---
 A kitchen does not need new cabinets, new flooring, and a demolition crew to feel noticeably different. In many homes, the largest improvement comes from correcting a few visible or functional weaknesses: poor task lighting, an outdated focal point, crowded counters, mismatched finishes, or storage that does not support the way the kitchen is actually used.
