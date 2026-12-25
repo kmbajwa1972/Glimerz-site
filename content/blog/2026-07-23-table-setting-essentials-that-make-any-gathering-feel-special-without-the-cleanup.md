@@ -7,17 +7,13 @@ categories:
   - Kitchen Accessories
 products:
   - product_name: Unbreakable Vintage-Style Wine Glasses.
-    affiliate_link: https://amzn.to/4hyRCWu?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/I/714rtIaVMYL._AC_SL1500_.jpg
   - product_name: Scalloped Waterproof Paper Placemats.
-    affiliate_link: https://amzn.to/44MuSuH?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/I/81RvsLdSv2L._AC_SL1500_.jpg
 mid_products:
   - product_name: Napkin rings (simple metal or wood set).
-    affiliate_link: https://amzn.to/4fh0YF0?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/I/61LEQ32lsLL._AC_SL1500_.jpg
   - product_name: Decorative serving tray/platter.
-    affiliate_link: https://amzn.to/4fPK40i?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/I/71Cd1SRjOHL._AC_SL1500_.jpg
 ---
 A memorable table does not require formal china or a complicated centerpiece. A good setting is really a small system: each guest has the pieces they need, the colors and materials relate to one another, serving dishes have somewhere to go, and cleanup does not become a second event for the host. The most useful approach is to decide how formal the meal will be, how many people are coming, and which pieces need to survive the cleanup before you start decorating.
@@ -167,5 +163,3 @@ This order prevents decorative purchases from taking priority over the pieces th
 - [ ] Fragile or difficult-care pieces are avoided when the occasion calls for easy cleanup.
 
 The best table setting is not the one with the most decoration. It is the one where guests immediately know where to sit, the meal has enough room to work, and the host is not left with an unnecessarily difficult cleanup. Start with the number of people, build only the place settings the menu requires, add one or two coordinated details, and let useful serving pieces do double duty as decoration.
-
-**Affiliate Disclosure:** Some product links on this page are affiliate links. If you purchase through them, Glimerz may earn a commission at no additional cost to you. Our recommendations are selected to support the practical guidance in this article.
