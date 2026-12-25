@@ -8,8 +8,7 @@ categories:
   - Kitchen Accessories
 guest_post: false
 products:
-  - affiliate_link: 
-    product_name: Serving Tray 4 Pcs.
+  - 
     photo: https://m.media-amazon.com/images/I/719pRWSWZnL._AC_SL1500_.jpg
   - product_name: small bar cart on wheels.
     photo: https://m.media-amazon.com/images/I/81sMzoincRL._AC_SL1500_.jpg
