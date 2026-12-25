@@ -10,13 +10,10 @@ categories:
 aliases:
    - /blog/test-post/
 products:
-  - 
-    product_name: Fullstar Pro Original Vegetable Chopper - Chopper and Spiralizer -
-      Food Chopper with Container
-    photo: https://m.media-amazon.com/images/I/81GZZyozv-L._AC_SL1500_.jpg
-  - product_name: 5-Blade Kitchen Salad Scissors - Multifunctional Herb, Vegetable &
-      Fruit Cutter
-    photo: https://m.media-amazon.com/images/I/41aKSI8TZiL._AC_SL1024_.jpg
+  - product_name: "Fullstar Pro Original Vegetable Chopper - Chopper and Spiralizer - Food Chopper with Container"
+    photo: "https://m.media-amazon.com/images/I/81GZZyozv-L._AC_SL1500_.jpg"
+  - product_name: "5-Blade Kitchen Salad Scissors - Multifunctional Herb, Vegetable & Fruit Cutter"
+    photo: "https://m.media-amazon.com/images/I/41aKSI8TZiL._AC_SL1024_.jpg"
 ---
 Kitchen gadgets are easy to buy and surprisingly difficult to store. A clever-looking tool can seem useful when you see it online, but after a few weeks it may end up at the back of a drawer because it solves a problem you rarely have. The better approach is to judge a gadget by your **actual cooking routine**. A useful tool should perform a task you do regularly, save enough time or effort to justify its space, be reasonably easy to clean, and remain accessible when you need it.
 
