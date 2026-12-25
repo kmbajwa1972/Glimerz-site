@@ -14,8 +14,7 @@ products:
 mid_products:
   - product_name: Glass meal prep container set.
     photo: https://m.media-amazon.com/images/I/81x+yB79b1L._AC_SL1500_.jpg
-  - affiliate_link: 
-    product_name: Divided/compartment meal prep containers.
+  - 
     photo: https://m.media-amazon.com/images/I/71mi-30zWbL._AC_SL1500_.jpg
 ---
 Meal prep is only useful when the food remains easy to identify, store, reheat, and eat throughout the week. The cooking may happen on Sunday, but the storage decisions determine what happens on Tuesday when the refrigerator is full and you need one meal quickly.
