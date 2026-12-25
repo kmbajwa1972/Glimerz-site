@@ -7,20 +7,15 @@ categories:
   - Home Decor
 products:
   - product_name: Smart dimmer switch
-    affiliate_link: https://a.co/d/06sJPCko?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/I/71BxHSSwAyL._AC_SL1500_.jpg
   - product_name: Home tool kit (general household set)
-    affiliate_link: https://a.co/d/0gD12nUu?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/I/81B-cu7r1KL._AC_SL1500_.jpg
 mid_products:
   - product_name: Soft-close cabinet hinges or drawer slides (multi-pack)
-    affiliate_link: https://a.co/d/08lq9Z6w?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/I/71a8clsXu4L._AC_SL1500_.jpg
   - product_name: Pull-out under-sink organizer
-    affiliate_link: https://a.co/d/055zvbjS?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/I/7190ZkFw6KL._AC_SL1500_.jpg
   - product_name: LED recessed downlight kit or dimmable LED bulbs (multi-pack)
-    affiliate_link: https://a.co/d/07JVciWQ?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/I/71ylar-+bZL._AC_SL1500_.jpg
 ai_promo: room
 ---
@@ -278,5 +273,3 @@ Renovating a newly built house is an opportunity to improve the parts that a sta
 Start with the invisible work. Measure before ordering. Coordinate trades before surfaces are finished. Test paint and lighting in the actual rooms. And give yourself permission to live with some builder-grade finishes until you know they genuinely need changing.
 
 A new house already gives you a strong starting point. A thoughtful renovation plan should make it **more functional, more personal, and easier to live in — without creating unnecessary work or expense.** *Note: Electrical, plumbing, structural, ventilation, and other regulated work should be planned and completed by appropriately qualified professionals and according to applicable local requirements. Warranty coverage and building requirements vary by location and builder, so check the documents for your property before making modifications.*
-
-*Disclaimer: Glimerz is a participant in the Amazon Services LLC Associates Program, an affiliate advertising program designed to provide advertising fees by advertising and linking to Amazon.com. When you click certain product links in this post and make a qualifying purchase, we may earn a small commission at no additional cost to you. We only recommend products we believe add genuine value to our readers.*
