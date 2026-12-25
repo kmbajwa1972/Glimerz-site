@@ -206,4 +206,4 @@ Before buying paint or committing to a new color, ask:
 
 A successful whole-home palette is less about finding five perfect colors and more about deciding how those colors will behave together. Start with the finishes you already own, establish an anchor neutral, choose a small supporting palette, and then repeat selected colors across the rooms that can see one another.
 
-The result should not feel like every room came from the same catalog. It should feel like the same home, with each room allowed to have its own character. *Disclosure: Glimerz may earn a commission from qualifying purchases made through affiliate links in this article. Product suggestions are included because they relate to the decorating methods discussed above.*
+The result should not feel like every room came from the same catalog. It should feel like the same home, with each room allowed to have its own character. Product suggestions in this article are optional examples for readers to research independently. Glimerz does not currently use affiliate links or earn commissions from purchases.
