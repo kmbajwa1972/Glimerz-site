@@ -8,19 +8,16 @@ categories:
   - Kitchen Accessories
 guest_post: false
 products:
-  - affiliate_link: https://link.amazon/B0ijQoz3d?tag=hunterpro0e-20
+  - affiliate_link: 
     product_name: Silicone Spatula Tongs and Basting Brush Set, 3-Piece 11.4 Inch Grey.
     photo: https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71zoNGs7exL._AC_SL1500_.jpg
   - product_name: Pyrex Essentials (3-Piece) Glass Mixing Bowls Set for Prepping and Baking.
-    affiliate_link: https://link.amazon/B020oRftI?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61p1YWXVmML._AC_SL1500_.jpg
 mid_products:
   - product_name: Silicone Spatula Tongs and Basting Brush Set, 3-Piece 11.4 Inch white.
-    affiliate_link: https://link.amazon/B0ieabDwE?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71O0ThKbACL._AC_SL1500_.jpg
   - product_name: Umite Chef Mixing Bowls with Airtight Lids Set, 8PCS Stainless
       Steel Nesting Bowls.
-    affiliate_link: https://link.amazon/B0dwMIblW?tag=hunterpro0e-20
     photo: https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/713OmOBh35L._AC_SL1500_.jpg
 ai_promo: ""
 ---
