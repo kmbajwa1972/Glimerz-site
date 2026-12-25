@@ -158,4 +158,4 @@ If those answers are yes, the system is doing what it needs to do.
 
  The best meal-prep storage system is not the one with the most containers. It is the one that matches your portions, your refrigerator, your transport routine, and the foods you actually prepare.
 
-Start with a few repeatable sizes, choose glass or plastic according to the job, label prepared food, plan freezer storage separately, and organize the refrigerator around visibility and access. Once the basics work, add specialized pieces only when a real problem remains. *Affiliate disclosure: Some product links in this article are affiliate links. If you purchase through them, Glimerz may earn a commission at no additional cost to you.*
+Start with a few repeatable sizes, choose glass or plastic according to the job, label prepared food, plan freezer storage separately, and organize the refrigerator around visibility and access. Once the basics work, add specialized pieces only when a real problem remains.
