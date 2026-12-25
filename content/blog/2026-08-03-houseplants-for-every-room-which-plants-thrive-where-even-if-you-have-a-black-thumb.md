@@ -15,6 +15,7 @@ mid_products:
   - product_name: low-light trailing plant like a pothos.
     photo: https://m.media-amazon.com/images/I/61pUrl7WK-L._AC_SL1000_.jpg
   - 
+    product_name: self-watering planter pot.
     photo: https://m.media-amazon.com/images/I/81dIR5pQAIL._AC_SL1500_.jpg
 ---
 Houseplants are one of the easiest ways to bring color, shape, and a sense of life into a home, but choosing them by appearance alone is a reliable way to create problems. A plant that looks perfect on a bright nursery shelf may struggle in a dark hallway. Another may tolerate a missed watering but fail quickly when its roots stay wet.
