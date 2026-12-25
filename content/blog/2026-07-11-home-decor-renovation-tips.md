@@ -8,8 +8,10 @@ categories:
 guest_post: false
 products:
   - 
+    photo: https://m.media-amazon.com/images/I/91bS3hnMXxL._AC_SX679_.jpg
     product_name: White 9-Tier Over The Door Pantry Organizer, Pantry Organization And Storage, Metal Hanging Spice Rack
   - 
+    product_name: 2 Pack Pull-Out Storage Organizers, Under Sink Organizer and Storage.
     photo: https://m.media-amazon.com/images/I/81jfLYe1G-L._AC_SL1500_.jpg
 keywords: home decor renovation, budget home improvements, affordable home decor, room renovation tips, home makeover ideas
 ai_promo: room
