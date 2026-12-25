@@ -134,3 +134,5 @@ Finally, do not ignore the manufacturer's care instructions. A fabric that needs
 The right sofa upholstery brings together comfort, appearance and realistic maintenance. Cotton and linen can offer a natural, relaxed feel; velvet adds depth and softness; chenille brings a textured finish; and many polyester, microfibre and performance options are designed with everyday use in mind. Each has strengths and limitations, and the quality of the actual fabric matters as much as its name.
 
 Start with the way your sofa will be used, compare the fabric samples at home, and ask clear questions about cleaning and durability. When the material suits your daily routine as well as your interior style, the sofa is more likely to remain a comfortable and attractive part of your home for years.
+
+*Images from [Pixabay.com](https://pixabay.com/).*
