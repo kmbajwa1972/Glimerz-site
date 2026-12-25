@@ -11,6 +11,7 @@ aliases:
    - /blog/test-post/
 products:
   - 
+    product_name: Fullstar Pro Original Vegetable Chopper - Chopper and Spiralizer -
       Food Chopper with Container
     photo: https://m.media-amazon.com/images/I/81GZZyozv-L._AC_SL1500_.jpg
   - product_name: 5-Blade Kitchen Salad Scissors - Multifunctional Herb, Vegetable &
