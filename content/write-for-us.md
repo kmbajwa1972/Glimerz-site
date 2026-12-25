@@ -28,7 +28,7 @@ We do not publish automatically generated filler, spun or lightly rewritten mate
 
 Links should be genuinely useful to the reader and directly relevant to the article. We do not accept excessive, irrelevant, or promotional link placement.
 
-Product recommendations may be included when they support the article's subject and provide practical value. Affiliate relationships and any sponsored relationship will be disclosed where applicable.
+Product recommendations may be included when they support the article's subject and provide practical value. Any paid sponsorship or commercial relationship will be clearly disclosed where applicable.
 
 ## What We Don't Accept
 
