@@ -141,4 +141,4 @@ The objective is consistency, not perfection. Cast iron can develop uneven color
 
  Good cast-iron care is mostly moisture control and sensible cleaning. Season bare iron with thin oil layers, avoid leaving it wet or soaking it for long periods, clean it normally, and pay attention to the actual condition of the cooking surface instead of chasing a perfect appearance.
 
-If you are buying your first piece, choose a size you can comfortably lift and a style that matches the food you cook most often. A well-maintained skillet can become a dependable everyday tool, while enameled cast iron can take over when acidic, slow-cooked, or one-pot recipes make more sense. *Affiliate disclosure: Some product links in this article are affiliate links. If you purchase through them, Glimerz may earn a commission at no additional cost to you.*
+If you are buying your first piece, choose a size you can comfortably lift and a style that matches the food you cook most often. A well-maintained skillet can become a dependable everyday tool, while enameled cast iron can take over when acidic, slow-cooked, or one-pot recipes make more sense.
