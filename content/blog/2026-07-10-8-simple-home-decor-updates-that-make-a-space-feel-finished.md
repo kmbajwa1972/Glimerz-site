@@ -1,19 +1,20 @@
 ---
-title: "8 Simple Home Decor Updates That Make a Space Feel Finished"
+title: 8 Simple Home Decor Updates That Make a Space Feel Finished.
 date: 2026-07-10T13:55:00.000-07:00
-description: "Eight practical home decor updates that make a room feel more finished, from lighting and rug placement to wall scale, texture, plants, hardware, and decluttering."
+description: Eight practical home decor updates that make a room feel more
+  finished, from lighting and rug placement to wall scale, texture, plants,
+  hardware, and decluttering.
 image: /images/kam-idris-_hqhx3lbn18-unsplash.jpg
 categories:
   - Home Decor
 guest_post: false
 products:
-  - 
-    photo: https://m.media-amazon.com/images/I/61fceMlXlPL._AC_SX522_.jpg
+  - photo: https://m.media-amazon.com/images/I/61fceMlXlPL._AC_SX522_.jpg
     product_name: 4-Pack Dimmable LED Under Cabinet Lights, 3 Color Temperatures
-keywords: home decor updates, home decor ideas, interior design tips, room makeover, layered lighting, area rug
+keywords: home decor updates, home decor ideas, interior design tips, room
+  makeover, layered lighting, area rug
 mid_products:
-  - 
-    photo: https://m.media-amazon.com/images/I/81YztU89iLL._AC_SL1500_.jpg
+  - photo: https://m.media-amazon.com/images/I/81YztU89iLL._AC_SL1500_.jpg
     product_name: 5x7 Washable Area Rug for Living Room
 ai_promo: room
 ---
