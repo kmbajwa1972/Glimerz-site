@@ -23,24 +23,10 @@ All prices below are **introductory starting rates in USD**. Final pricing depen
 | Relevant banner placement | **$35 / 30 days** | One approved banner in an agreed available location for 30 days. Advertiser supplies the creative. |
 | In-article promotional feature | **$45 / 30 days** | One clearly labelled promotional box in a relevant existing article for 30 days, subject to approval and availability. |
 | Sponsored article + banner | **$195** | One original sponsored article written by Glimerz plus one relevant banner for 30 days, subject to approval. |
-| Social promotions bonus | **Included with eligible paid collaboration** | Up to two suitable posts or pins per supported platform for the agreed campaign, subject to the conditions below. |
 | Additional social promotion | **Quoted individually** | Extra posts or pins, custom creative, manual publishing or work beyond the introductory bonus. |
 | Expert quote or contribution | **Quoted individually** | Considered when relevant; fee, attribution, deadline and permitted use agreed in writing. |
 
 Applicable taxes and payment-provider fees, if any, will be identified before an order is confirmed. These rates do not guarantee impressions, clicks, leads, sales, search rankings or other campaign outcomes.
-
-## Social promotions bonus
-
-Eligible paid collaborations may include up to two suitable posts or pins per supported platform at no additional charge. This is a campaign bonus, not an unconditional free service.
-
-- Platforms may include Facebook, Instagram, YouTube and Pinterest, depending on connected accounts, account eligibility, platform features and the requested format.
-- The allowance is up to two posts or pins per supported platform for the agreed campaign. It does not automatically mean two posts per platform for every article.
-- We will confirm the eligible platforms and formats in writing before accepting the order.
-- The advertiser must supply suitable, approved images, copy, links and other required assets on time.
-- If a platform or publishing workflow is unavailable, we will not claim that posting there is included or completed.
-- Additional posts, pins, custom assets or manual work may be quoted separately.
-
-No reach, views, impressions, engagement, followers, clicks or sales are guaranteed.
 
 ## How our services work
 
@@ -104,7 +90,7 @@ Glimerz may decline an advertiser, product, category, claim or campaign at its d
 
 1. **Enquiry:** Send your name or organisation, website, brand or product, target audience, preferred service, proposed links, budget and desired timing.
 2. **Initial assessment:** We review relevance, suitability, available placements and service fit.
-3. **Written quote:** We confirm the scope, deliverables, price, revisions, link treatment, disclosures, social bonus eligibility and estimated timing.
+3. **Written quote:** We confirm the scope, deliverables, price, revisions, link treatment, disclosures and estimated timing.
 4. **Payment and materials:** Unless agreed otherwise in writing, full payment is due before paid work begins or publication is scheduled. Required materials must also be received.
 5. **Review and revisions:** We review the materials and may request reasonable changes. Additional paid work must be approved before it starts.
 6. **Final approval and publication:** Publication takes place only after editorial approval, required payment and completion of the agreed materials.
