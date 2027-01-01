@@ -148,4 +148,4 @@ Changing one variable at a time makes troubleshooting easier. If you move a plan
 
  The easiest way to become better at houseplants is not to memorize a huge list of species. Learn to read the conditions in your home. Start with light. Then consider watering habits, humidity, temperature, mature size, drainage, and safety. A pothos that thrives on one shelf may struggle in another room, while a snake plant that tolerates a darker corner may be a poor choice for a permanently wet bathroom.
 
-Choose plants for the home you actually have and the routine you actually follow. Start with one or two forgiving varieties, observe how they respond, and expand your collection only when you understand what your rooms can support. *Disclosure: Some product links in this article are affiliate links. If you purchase through them, Glimerz may earn a commission at no additional cost to you.*
+Choose plants for the home you actually have and the routine you actually follow. Start with one or two forgiving varieties, observe how they respond, and expand your collection only when you understand what your rooms can support.
